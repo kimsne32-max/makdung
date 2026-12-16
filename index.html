@@ -318,7 +318,7 @@ const BASIC_TERMS=[['시가총액','주가 × 발행 주식 수. 회사의 전�
 const $=id=>document.getElementById(id);
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 const safeUrl=u=>/^https:\/\//.test(u||'')?esc(u):'';
-const when=iso=>iso?new Date(iso).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'';
+const when=iso=>{if(!iso)return'';const d=new Date(iso);return isNaN(d.getTime())?String(iso):d.toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})};
 const LS=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch{return d}};
 function toast(s){$('toast').textContent=s;$('toast').style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>$('toast').style.display='none',2600)}
 function closeModal(id){$(id).classList.remove('open')}
@@ -678,6 +678,13 @@ async function fetchLiveQuotes(manual){
     if(!res.ok) throw new Error('HTTP ' + res.status);
     const data = await res.json();
     if(data && data.quotes){
+      window.BRIEFING = window.BRIEFING || {};
+      if(data.headline){
+        window.BRIEFING.headline = data.headline;
+      }
+      if(data.generatedAt){
+        window.BRIEFING.generatedAt = data.generatedAt;
+      }
       Object.entries(data.quotes).forEach(([tk, q]) => {
         LIVE_QUOTES[tk] = Object.assign({}, LIVE_QUOTES[tk] || {}, q);
         if(q.headlines && q.headlines.length){
