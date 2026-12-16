@@ -1,178 +1,358 @@
 {
-  "generatedAt": "2026-12-16 15:17 KST",
+  "generatedAt": "2026-12-17 08:38 KST",
   "quotes": {
     "160550": {
       "ticker": "160550",
       "name": "NEW (넥스트엔터테인먼트월드)",
       "exchange": "KOSDAQ",
       "sector": "미디어·엔터",
-      "price": 1437,
+      "price": 1435,
       "prevClose": 1366,
-      "change": 71,
-      "changePct": 5.2,
+      "change": 69,
+      "changePct": 5.05,
       "open": 1384,
       "high": 1490,
       "low": 1350,
-      "volume": 218135,
+      "volume": 210296,
       "marketCapText": "약 401억 원",
       "range52w": "929원 ~ 2,635원",
-      "updatedAt": "2026-12-16 15:17 KST",
+      "updatedAt": "2026-12-17 08:38 KST",
       "earningsDate": "2027-03-19",
       "earningsLabel": "2026년 4분기·연간 사업보고서 (예상)",
       "intraday": [
         [
-          "09:05",
-          1409
-        ],
-        [
-          "09:15",
-          1421
-        ],
-        [
-          "09:30",
-          1405
-        ],
-        [
-          "09:50",
+          "09:45",
           1411
         ],
         [
-          "10:15",
+          "09:50",
+          1405
+        ],
+        [
+          "09:55",
+          1406
+        ],
+        [
+          "10:00",
+          1403
+        ],
+        [
+          "10:05",
+          1400
+        ],
+        [
+          "10:10",
           1388
+        ],
+        [
+          "10:15",
+          1389
+        ],
+        [
+          "10:20",
+          1387
+        ],
+        [
+          "10:25",
+          1389
+        ],
+        [
+          "10:30",
+          1390
         ],
         [
           "10:35",
           1390
         ],
         [
-          "10:50",
+          "10:40",
+          1391
+        ],
+        [
+          "10:45",
           1396
         ],
         [
-          "11:15",
-          1405
+          "10:50",
+          1394
         ],
         [
-          "11:35",
-          1417
-        ],
-        [
-          "12:00",
-          1438
-        ],
-        [
-          "12:30",
-          1442
-        ],
-        [
-          "12:45",
-          1444
-        ],
-        [
-          "13:05",
-          1441
-        ],
-        [
-          "13:25",
+          "11:05",
           1402
         ],
         [
-          "13:35",
+          "11:10",
+          1405
+        ],
+        [
+          "11:15",
+          1403
+        ],
+        [
+          "11:20",
+          1414
+        ],
+        [
+          "11:25",
+          1416
+        ],
+        [
+          "11:30",
+          1417
+        ],
+        [
+          "11:35",
+          1418
+        ],
+        [
+          "11:40",
+          1418
+        ],
+        [
+          "11:45",
+          1418
+        ],
+        [
+          "11:50",
+          1418
+        ],
+        [
+          "11:55",
+          1438
+        ],
+        [
+          "12:00",
+          1437
+        ],
+        [
+          "12:05",
+          1437
+        ],
+        [
+          "12:10",
+          1436
+        ],
+        [
+          "12:15",
+          1437
+        ],
+        [
+          "12:20",
+          1436
+        ],
+        [
+          "12:25",
+          1442
+        ],
+        [
+          "12:30",
+          1440
+        ],
+        [
+          "12:35",
+          1444
+        ],
+        [
+          "12:40",
+          1444
+        ],
+        [
+          "12:45",
+          1437
+        ],
+        [
+          "12:50",
+          1441
+        ],
+        [
+          "13:00",
+          1441
+        ],
+        [
+          "13:10",
+          1435
+        ],
+        [
+          "13:15",
+          1428
+        ],
+        [
+          "13:20",
+          1402
+        ],
+        [
+          "13:25",
+          1398
+        ],
+        [
+          "13:30",
           1397
+        ],
+        [
+          "13:35",
+          1399
+        ],
+        [
+          "13:40",
+          1404
+        ],
+        [
+          "13:45",
+          1404
+        ],
+        [
+          "13:50",
+          1429
         ],
         [
           "13:55",
           1429
         ],
         [
+          "14:00",
+          1436
+        ],
+        [
+          "14:05",
+          1439
+        ],
+        [
           "14:10",
+          1438
+        ],
+        [
+          "14:15",
+          1438
+        ],
+        [
+          "14:20",
+          1439
+        ],
+        [
+          "14:25",
+          1439
+        ],
+        [
+          "14:30",
           1439
         ],
         [
           "14:35",
-          1439
+          1443
         ],
         [
-          "14:45",
+          "14:40",
           1447
         ],
         [
-          "15:00",
+          "14:45",
+          1446
+        ],
+        [
+          "14:50",
+          1443
+        ],
+        [
+          "14:55",
           1444
         ],
         [
-          "15:15",
-          1442
-        ],
-        [
-          "15:17",
-          1437
+          "15:00",
+          1435
         ]
       ],
       "daily": [
         [
+          "11/26",
+          1029
+        ],
+        [
+          "11/27",
+          1085
+        ],
+        [
+          "11/30",
+          1092
+        ],
+        [
+          "12/01",
+          1067
+        ],
+        [
           "12/02",
-          1076
+          1078
         ],
         [
           "12/03",
-          1079
+          1075
         ],
         [
           "12/04",
-          1064
+          1069
         ],
         [
           "12/07",
-          1106
+          1097
         ],
         [
           "12/08",
-          1168
+          1190
         ],
         [
           "12/09",
-          1254
+          1260
         ],
         [
           "12/10",
-          1221
+          1215
         ],
         [
           "12/11",
-          1230
+          1199
         ],
         [
           "12/14",
-          1282
+          1289
         ],
         [
           "12/15",
-          1369
+          1366
         ],
         [
           "12/16",
-          1437
+          1435
         ]
       ],
       "headlines": [
         {
-          "date": "12.16",
-          "publisher": "디지털투데이",
-          "title": "넥스트엔터테인먼트월드 사실상지배주주 김우택 회장, 소유 주식 수량 변동",
-          "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723057"
+          "date": "12.08",
+          "publisher": "파이낸스투데이",
+          "title": "NEW, 수성자산운용 보유비율 10.09%로…전환사채 행사가액 조정",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YNUNXTEpTVUEyWXJUN1dOQVVYUUxOYlg1aVZtNW8wMWphWjQ2aDUtcTRjdDl0RUd4aGh0NmR3U3NVQWxYQWZIN2cyWldfOGZBa3hIZXV0Qi0xTDNEUGdzV25fa1FSbTc3ZUU4MA?oc=5"
         },
         {
-          "date": "11.19",
-          "publisher": "뉴스핌",
-          "title": "NEW, 영진위 한중 IP쇼케이스 기업탐방…K콘텐츠 中교류 신호탄 될까",
-          "url": "https://www.newspim.com/news/view/20261119001193"
+          "date": "11.11",
+          "publisher": "서울경제",
+          "title": "NEW, 최대주주 10억원 주식 매입…‘뱀피르’ ‘고딩형사’ 등 영화 라인업 승부수",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PNEtwbFdmWThobzAxUlV4Y3o0SFZTSEo2cnFvaC1qYXdNbXJwMmlsYTdXUDZyaGhWMXRxZ2hmNGtCTUlRQlZSMGZiNlNnRjNjUEHSAVNBVV95cUxNQ2RfaGFOVE5mOEc4Ums5UExZSml5VE56TEpndEdPTFNsdUxLazZndXF6dkExUFZ2OG84bk9WTE5hdl94SEdOTXFtaWJmUko4cUZYbw?oc=5"
         },
         {
           "date": "11.13",
           "publisher": "MTN 머니투데이방송",
-          "title": "김우택 10억 베팅에 자회사 IPO도…NEW, 재평가 노린다",
-          "url": "https://news.mtn.co.kr/article/2026111209564738822"
+          "title": "김우택 10억 베팅에 자회사 IPO도…NEW, 재평가 노린다 [엔터코노미]",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lX3A0LW1YYjV6MUYwN2pwdHpKSDBoTXVtZTNMZGFxem5wLXZXLUhNanNsNWVjYWZfX1RDX3hodUJWTjEzSW15T3ZUR296eUZfNENGaEE0ZEhvbklBWWpj?oc=5"
+        },
+        {
+          "date": "11.15",
+          "publisher": "인포스탁데일리",
+          "title": "NEW(160550), 신작 넷플릭스와 글로벌 판권계약 체결",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUMHhxU1hia1BSNE1OYW9RUjJ5MldJWDlHTTdPWU42RkxwWGhsU05LOWM2MTFFWXVoN1UxcHljSnIxUVkyYTR2X0ZjRjIxc190RVZFOURpSExEdmF3aXRBUXduV29PUXNoZnlTMnh4SXFtU1U5?oc=5"
+        },
+        {
+          "date": "04.11",
+          "publisher": "마켓인",
+          "title": "NEW, 70억 규모 전환사채 발행 결정",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjR3h5VXI4M1RDRmhYUm8xRk1JcVQ3OFpUdGRqTWVJbzhrUHI0ZHBPM0FMcEtJY2tQX3lGdjFxd1IxTDdLRWxLQk85eHpMdHJLLUdicmpjUWUxZGdNYy1oRUpVMDA5ZFFmY3EzOEJGWjlWSDQ?oc=5"
         }
       ]
     }
