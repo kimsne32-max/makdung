@@ -1,31 +1,40 @@
 {
-  "generatedAt": "2026-12-17 09:05 KST",
-  "headline": "NEW이(가) 1,435원으로 +5.05% 올랐어. 최근 소식은 'NEW, 수성자산운용 보유비율 10.09%로…전환사채 행사가액 조정' 참고해.",
+  "generatedAt": "2026-12-17 09:28 KST",
+  "headline": "NEW이(가) 1,483원으로 +3.34% 올랐어. 최근 소식은 'NEW, 수성자산운용 보유비율 10.09%로…전환사채 행사가액 조정' 참고해.",
   "quotes": {
     "160550": {
       "ticker": "160550",
       "name": "NEW (넥스트엔터테인먼트월드)",
       "exchange": "KOSDAQ",
       "sector": "미디어·엔터",
-      "price": 1435,
-      "prevClose": 1366,
-      "change": 69,
-      "changePct": 5.05,
+      "price": 1483,
+      "prevClose": 1435,
+      "change": 48,
+      "changePct": 3.34,
       "open": 1435,
-      "high": 1435,
+      "high": 1491,
       "low": 1435,
-      "volume": 0,
+      "volume": 10570,
       "marketCapText": "약 401억 원",
       "range52w": "929원 ~ 2,635원",
-      "updatedAt": "2026-12-17 09:05 KST",
+      "updatedAt": "2026-12-17 09:28 KST",
       "earningsDate": "2027-03-19",
       "earningsLabel": "2026년 4분기·연간 사업보고서 (예상)",
-      "intraday": [],
-      "daily": [
+      "intraday": [
         [
-          "11/26",
-          1029
+          "09:00",
+          1481
         ],
+        [
+          "09:05",
+          1490
+        ],
+        [
+          "09:07",
+          1483
+        ]
+      ],
+      "daily": [
         [
           "11/27",
           1085
@@ -81,6 +90,10 @@
         [
           "12/16",
           1435
+        ],
+        [
+          "12/17",
+          1483
         ]
       ],
       "headlines": [
