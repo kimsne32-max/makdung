@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-18 09:27 KST",
-  "headline": "NEW이(가) 1,437원으로 -3.56% 내렸어. 최근 소식은 'NEW, 수성자산운용 보유비율 10.09%로…전환사채 행사가액 조정' 참고해.",
+  "generatedAt": "2026-12-18 10:31 KST",
+  "headline": "NEW이(가) 1,446원으로 -2.95% 내렸어. 최근 소식은 'NEW, 수성자산운용 보유비율 10.09%로…전환사채 행사가액 조정' 참고해.",
   "quotes": {
     "160550": {
       "ticker": "160550",
       "name": "NEW (넥스트엔터테인먼트월드)",
       "exchange": "KOSDAQ",
       "sector": "미디어·엔터",
-      "price": 1437,
+      "price": 1446,
       "prevClose": 1490,
-      "change": -53,
-      "changePct": -3.56,
+      "change": -44,
+      "changePct": -2.95,
       "open": 1483,
-      "high": 1483,
-      "low": 1437,
-      "volume": 3789,
+      "high": 1497,
+      "low": 1400,
+      "volume": 28489,
       "marketCapText": "약 401억 원",
       "range52w": "929원 ~ 2,635원",
-      "updatedAt": "2026-12-18 09:27 KST",
+      "updatedAt": "2026-12-18 10:31 KST",
       "earningsDate": "2027-03-19",
       "earningsLabel": "2026년 4분기·연간 사업보고서 (예상)",
       "intraday": [
@@ -30,8 +30,60 @@
           1438
         ],
         [
-          "09:07",
-          1437
+          "09:10",
+          1423
+        ],
+        [
+          "09:15",
+          1442
+        ],
+        [
+          "09:20",
+          1438
+        ],
+        [
+          "09:25",
+          1433
+        ],
+        [
+          "09:30",
+          1460
+        ],
+        [
+          "09:35",
+          1470
+        ],
+        [
+          "09:40",
+          1484
+        ],
+        [
+          "09:45",
+          1494
+        ],
+        [
+          "09:50",
+          1485
+        ],
+        [
+          "09:55",
+          1456
+        ],
+        [
+          "10:00",
+          1455
+        ],
+        [
+          "10:05",
+          1438
+        ],
+        [
+          "10:10",
+          1450
+        ],
+        [
+          "10:11",
+          1446
         ]
       ],
       "daily": [
@@ -93,7 +145,7 @@
         ],
         [
           "12/18",
-          1437
+          1446
         ]
       ],
       "headlines": [
@@ -116,16 +168,16 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lX3A0LW1YYjV6MUYwN2pwdHpKSDBoTXVtZTNMZGFxem5wLXZXLUhNanNsNWVjYWZfX1RDX3hodUJWTjEzSW15T3ZUR296eUZfNENGaEE0ZEhvbklBWWpj?oc=5"
         },
         {
+          "date": "07.20",
+          "publisher": "edaily.co.kr",
+          "title": "NEW, 배당·자사주 취득 재원 확보… 주주가치 제고",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTjVBdHVpMTg2VkhEWjJWZXZFMzcwN1J3Z1JoRDJKb2ZOV1hqM1JoRzQ2ck54Tm9PcVlfWEVlSXp6NGxNbHJtb1RlQTRFNjBPV09WSTNiSUh2Q0lJZTdWWTFnQ3c3MWpFb2t0Rk54V05xbGhpX2JHMGp5MzdvdXJYbg?oc=5"
+        },
+        {
           "date": "11.15",
           "publisher": "인포스탁데일리",
           "title": "NEW(160550), 신작 넷플릭스와 글로벌 판권계약 체결",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUMHhxU1hia1BSNE1OYW9RUjJ5MldJWDlHTTdPWU42RkxwWGhsU05LOWM2MTFFWXVoN1UxcHljSnIxUVkyYTR2X0ZjRjIxc190RVZFOURpSExEdmF3aXRBUXduV29PUXNoZnlTMnh4SXFtU1U5?oc=5"
-        },
-        {
-          "date": "04.11",
-          "publisher": "마켓인",
-          "title": "NEW, 70억 규모 전환사채 발행 결정",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjR3h5VXI4M1RDRmhYUm8xRk1JcVQ3OFpUdGRqTWVJbzhrUHI0ZHBPM0FMcEtJY2tQX3lGdjFxd1IxTDdLRWxLQk85eHpMdHJLLUdicmpjUWUxZGdNYy1oRUpVMDA5ZFFmY3EzOEJGWjlWSDQ?oc=5"
         }
       ]
     }
