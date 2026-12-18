@@ -1,272 +1,40 @@
 {
-  "generatedAt": "2026-12-17 16:30 KST",
-  "headline": "NEW이(가) 1,490원으로 +3.83% 올랐어. 최근 소식은 'NEW, 수성자산운용 보유비율 10.09%로…전환사채 행사가액 조정' 참고해.",
+  "generatedAt": "2026-12-18 09:27 KST",
+  "headline": "NEW이(가) 1,437원으로 -3.56% 내렸어. 최근 소식은 'NEW, 수성자산운용 보유비율 10.09%로…전환사채 행사가액 조정' 참고해.",
   "quotes": {
     "160550": {
       "ticker": "160550",
       "name": "NEW (넥스트엔터테인먼트월드)",
       "exchange": "KOSDAQ",
       "sector": "미디어·엔터",
-      "price": 1490,
-      "prevClose": 1435,
-      "change": 55,
-      "changePct": 3.83,
-      "open": 1435,
-      "high": 1550,
-      "low": 1382,
-      "volume": 266055,
+      "price": 1437,
+      "prevClose": 1490,
+      "change": -53,
+      "changePct": -3.56,
+      "open": 1483,
+      "high": 1483,
+      "low": 1437,
+      "volume": 3789,
       "marketCapText": "약 401억 원",
       "range52w": "929원 ~ 2,635원",
-      "updatedAt": "2026-12-17 16:30 KST",
+      "updatedAt": "2026-12-18 09:27 KST",
       "earningsDate": "2027-03-19",
       "earningsLabel": "2026년 4분기·연간 사업보고서 (예상)",
       "intraday": [
         [
-          "10:00",
-          1490
+          "09:00",
+          1450
         ],
         [
-          "10:05",
-          1490
+          "09:05",
+          1438
         ],
         [
-          "10:10",
-          1486
-        ],
-        [
-          "10:15",
-          1516
-        ],
-        [
-          "10:20",
-          1510
-        ],
-        [
-          "10:25",
-          1525
-        ],
-        [
-          "10:30",
-          1532
-        ],
-        [
-          "10:35",
-          1547
-        ],
-        [
-          "10:40",
-          1533
-        ],
-        [
-          "10:45",
-          1544
-        ],
-        [
-          "10:50",
-          1537
-        ],
-        [
-          "10:55",
-          1533
-        ],
-        [
-          "11:00",
-          1532
-        ],
-        [
-          "11:05",
-          1529
-        ],
-        [
-          "11:10",
-          1528
-        ],
-        [
-          "11:15",
-          1529
-        ],
-        [
-          "11:20",
-          1529
-        ],
-        [
-          "11:25",
-          1522
-        ],
-        [
-          "11:30",
-          1517
-        ],
-        [
-          "11:35",
-          1510
-        ],
-        [
-          "11:40",
-          1516
-        ],
-        [
-          "11:45",
-          1516
-        ],
-        [
-          "11:50",
-          1514
-        ],
-        [
-          "11:55",
-          1514
-        ],
-        [
-          "12:00",
-          1515
-        ],
-        [
-          "12:05",
-          1515
-        ],
-        [
-          "12:10",
-          1500
-        ],
-        [
-          "12:15",
-          1496
-        ],
-        [
-          "12:20",
-          1497
-        ],
-        [
-          "12:30",
-          1505
-        ],
-        [
-          "12:35",
-          1504
-        ],
-        [
-          "12:40",
-          1504
-        ],
-        [
-          "12:45",
-          1500
-        ],
-        [
-          "12:50",
-          1500
-        ],
-        [
-          "12:55",
-          1497
-        ],
-        [
-          "13:00",
-          1498
-        ],
-        [
-          "13:05",
-          1497
-        ],
-        [
-          "13:10",
-          1497
-        ],
-        [
-          "13:15",
-          1497
-        ],
-        [
-          "13:20",
-          1491
-        ],
-        [
-          "13:25",
-          1500
-        ],
-        [
-          "13:30",
-          1500
-        ],
-        [
-          "13:35",
-          1505
-        ],
-        [
-          "13:40",
-          1507
-        ],
-        [
-          "13:45",
-          1506
-        ],
-        [
-          "13:50",
-          1504
-        ],
-        [
-          "13:55",
-          1500
-        ],
-        [
-          "14:00",
-          1500
-        ],
-        [
-          "14:05",
-          1499
-        ],
-        [
-          "14:10",
-          1497
-        ],
-        [
-          "14:15",
-          1499
-        ],
-        [
-          "14:20",
-          1496
-        ],
-        [
-          "14:25",
-          1492
-        ],
-        [
-          "14:30",
-          1491
-        ],
-        [
-          "14:35",
-          1490
-        ],
-        [
-          "14:40",
-          1490
-        ],
-        [
-          "14:45",
-          1490
-        ],
-        [
-          "14:50",
-          1490
-        ],
-        [
-          "14:55",
-          1490
-        ],
-        [
-          "15:00",
-          1490
+          "09:07",
+          1437
         ]
       ],
       "daily": [
-        [
-          "11/27",
-          1085
-        ],
         [
           "11/30",
           1092
@@ -322,6 +90,10 @@
         [
           "12/17",
           1490
+        ],
+        [
+          "12/18",
+          1437
         ]
       ],
       "headlines": [
@@ -344,16 +116,16 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lX3A0LW1YYjV6MUYwN2pwdHpKSDBoTXVtZTNMZGFxem5wLXZXLUhNanNsNWVjYWZfX1RDX3hodUJWTjEzSW15T3ZUR296eUZfNENGaEE0ZEhvbklBWWpj?oc=5"
         },
         {
-          "date": "07.20",
-          "publisher": "edaily.co.kr",
-          "title": "NEW, 배당·자사주 취득 재원 확보… 주주가치 제고",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTjVBdHVpMTg2VkhEWjJWZXZFMzcwN1J3Z1JoRDJKb2ZOV1hqM1JoRzQ2ck54Tm9PcVlfWEVlSXp6NGxNbHJtb1RlQTRFNjBPV09WSTNiSUh2Q0lJZTdWWTFnQ3c3MWpFb2t0Rk54V05xbGhpX2JHMGp5MzdvdXJYbg?oc=5"
-        },
-        {
           "date": "11.15",
           "publisher": "인포스탁데일리",
           "title": "NEW(160550), 신작 넷플릭스와 글로벌 판권계약 체결",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUMHhxU1hia1BSNE1OYW9RUjJ5MldJWDlHTTdPWU42RkxwWGhsU05LOWM2MTFFWXVoN1UxcHljSnIxUVkyYTR2X0ZjRjIxc190RVZFOURpSExEdmF3aXRBUXduV29PUXNoZnlTMnh4SXFtU1U5?oc=5"
+        },
+        {
+          "date": "04.11",
+          "publisher": "마켓인",
+          "title": "NEW, 70억 규모 전환사채 발행 결정",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjR3h5VXI4M1RDRmhYUm8xRk1JcVQ3OFpUdGRqTWVJbzhrUHI0ZHBPM0FMcEtJY2tQX3lGdjFxd1IxTDdLRWxLQk85eHpMdHJLLUdicmpjUWUxZGdNYy1oRUpVMDA5ZFFmY3EzOEJGWjlWSDQ?oc=5"
         }
       ]
     }
