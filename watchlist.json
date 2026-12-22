@@ -19,5 +19,54 @@
     "market": "US",
     "exchange": "US",
     "sector": "양자컴퓨팅"
+  },
+  {
+    "ticker": "247540",
+    "name": "에코프로비엠",
+    "market": "KR",
+    "exchange": "KOSDAQ",
+    "sector": "2차전지"
+  },
+  {
+    "ticker": "005490",
+    "name": "POSCO홀딩스",
+    "market": "KR",
+    "exchange": "KOSPI",
+    "sector": "철강·소재"
+  },
+  {
+    "ticker": "462010",
+    "name": "TIGER 2차전지소재Fn",
+    "market": "KR",
+    "exchange": "KOSPI",
+    "sector": "ETF·2차전지"
+  },
+  {
+    "ticker": "CRCL",
+    "name": "서클 인터넷 그룹",
+    "market": "US",
+    "exchange": "US",
+    "sector": "핀테크"
+  },
+  {
+    "ticker": "SPCX",
+    "name": "스페이스X",
+    "market": "US",
+    "exchange": "US",
+    "sector": "우주항공"
+  },
+  {
+    "ticker": "AIPO",
+    "name": "AIPO (AI·전력 인프라 ETF)",
+    "market": "US",
+    "exchange": "US",
+    "sector": "ETF·AI 인프라"
+  },
+  {
+    "ticker": "RKLB",
+    "name": "로켓 랩",
+    "market": "US",
+    "exchange": "US",
+    "sector": "우주항공"
   }
 ]
