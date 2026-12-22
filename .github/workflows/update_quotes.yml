@@ -2,7 +2,7 @@ name: Update Korean Stock Quotes
 
 on:
   schedule:
-    - cron: '*/30 0-7 * * 1-5'
+    - cron: '*/30 0-7,13-21 * * 1-5'
   workflow_dispatch:
 
 permissions:

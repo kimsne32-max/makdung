@@ -5,5 +5,19 @@
     "market": "KR",
     "exchange": "KOSDAQ",
     "sector": "미디어·엔터"
+  },
+  {
+    "ticker": "003670",
+    "name": "포스코퓨처엠",
+    "market": "KR",
+    "exchange": "KOSPI",
+    "sector": "2차전지"
+  },
+  {
+    "ticker": "IONQ",
+    "name": "아이온큐",
+    "market": "US",
+    "exchange": "US",
+    "sector": "양자컴퓨팅"
   }
 ]
