@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-23 07:00 KST",
+  "generatedAt": "2026-12-23 09:26 KST",
   "headline": "아이온큐이(가) $32.70으로 -9.74% 내렸어. 최근 소식은 '아이온큐(IONQ) 주가 전망 2026: 평균 목표가 54달러, 스카이워터 인수와…' 참고해.",
-  "headlineNote": "관심 10개 · 시장 지수 2개 · 관찰 후보 17개를 2026-12-23 07:00 KST 기준으로 새로 갱신했어.",
+  "headlineNote": "관심 10개 · 시장 지수 2개 · 관찰 후보 17개를 2026-12-23 09:26 KST 기준으로 새로 갱신했어.",
   "markets": [
     {
       "title": "국내 증시 · 환율",
-      "asOf": "2026-12-23 07:00 KST",
+      "asOf": "2026-12-23 09:26 KST",
       "facts": [
-        "코스피: 5,173.41pt (-2.21%)",
-        "코스닥: 744.27pt (-0.35%)",
-        "원/달러: 1,337.04원 (+0.36%)"
+        "코스피: 5,256.70pt (+1.61%)",
+        "코스닥: 743.76pt (-0.07%)",
+        "원/달러: 1,339.17원 (+0.19%)"
       ],
-      "reading": "전반적으로 약세 흐름이야. 관심 종목이 시장 때문인지 개별 악재 때문인지 구분해서 봐.",
+      "reading": "전반적으로 상승 우위 흐름이야. 변동성 큰 종목은 추격 매수 전에 이유부터 확인해.",
       "sources": [
         {
           "publisher": "Yahoo Finance",
@@ -23,12 +23,12 @@
     },
     {
       "title": "미국 증시",
-      "asOf": "2026-12-23 07:00 KST",
+      "asOf": "2026-12-23 09:26 KST",
       "facts": [
         "나스닥: 24,745.98pt (-1.08%)",
-        "S&P 500: 7,318.07pt (-0.42%)"
+        "S&P 500: 7,349.16pt (+0.66%)"
       ],
-      "reading": "전반적으로 약세 흐름이야. 관심 종목이 시장 때문인지 개별 악재 때문인지 구분해서 봐.",
+      "reading": "혼조세 흐름이야. 지수보다 개별 종목 뉴스랑 거래량을 같이 체크해.",
       "sources": [
         {
           "publisher": "Yahoo Finance",
@@ -45,254 +45,34 @@
       "name": "NEW (넥스트엔터테인먼트월드)",
       "exchange": "KOSDAQ",
       "sector": "미디어·엔터",
-      "price": 1416,
-      "prevClose": 1405,
-      "change": 11,
-      "changePct": 0.78,
-      "open": 1405,
-      "high": 1480,
-      "low": 1381,
-      "volume": 46260,
+      "price": 1408,
+      "prevClose": 1416,
+      "change": -8,
+      "changePct": -0.56,
+      "open": 1416,
+      "high": 1417,
+      "low": 1390,
+      "volume": 40,
       "marketCapText": "약 401억 원",
       "range52w": "929원 ~ 2,635원",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "earningsDate": "2027-03-19",
       "earningsLabel": "2026년 4분기·연간 사업보고서 (예상)",
       "intraday": [
         [
           "09:00",
-          1461
+          1410
         ],
         [
           "09:05",
-          1458
+          1408
         ],
         [
-          "09:10",
-          1448
-        ],
-        [
-          "09:15",
-          1411
-        ],
-        [
-          "09:20",
-          1447
-        ],
-        [
-          "09:25",
-          1474
-        ],
-        [
-          "09:30",
-          1454
-        ],
-        [
-          "09:35",
-          1449
-        ],
-        [
-          "09:40",
-          1450
-        ],
-        [
-          "09:45",
-          1446
-        ],
-        [
-          "09:50",
-          1427
-        ],
-        [
-          "09:55",
-          1426
-        ],
-        [
-          "10:00",
-          1405
-        ],
-        [
-          "10:05",
-          1405
-        ],
-        [
-          "10:10",
-          1419
-        ],
-        [
-          "10:15",
-          1416
-        ],
-        [
-          "10:20",
-          1412
-        ],
-        [
-          "10:25",
-          1407
-        ],
-        [
-          "10:30",
-          1407
-        ],
-        [
-          "10:35",
-          1400
-        ],
-        [
-          "10:40",
-          1402
-        ],
-        [
-          "10:45",
-          1404
-        ],
-        [
-          "10:50",
-          1406
-        ],
-        [
-          "10:55",
-          1417
-        ],
-        [
-          "11:00",
-          1401
-        ],
-        [
-          "11:05",
-          1409
-        ],
-        [
-          "11:10",
-          1406
-        ],
-        [
-          "11:15",
-          1403
-        ],
-        [
-          "11:25",
-          1395
-        ],
-        [
-          "11:30",
-          1404
-        ],
-        [
-          "11:35",
-          1403
-        ],
-        [
-          "11:40",
-          1388
-        ],
-        [
-          "11:45",
-          1388
-        ],
-        [
-          "12:00",
-          1393
-        ],
-        [
-          "12:10",
-          1402
-        ],
-        [
-          "12:15",
-          1403
-        ],
-        [
-          "12:20",
-          1403
-        ],
-        [
-          "12:25",
-          1402
-        ],
-        [
-          "12:30",
-          1400
-        ],
-        [
-          "12:35",
-          1395
-        ],
-        [
-          "12:40",
-          1398
-        ],
-        [
-          "12:45",
-          1401
-        ],
-        [
-          "12:50",
-          1398
-        ],
-        [
-          "12:55",
-          1405
-        ],
-        [
-          "13:15",
-          1398
-        ],
-        [
-          "13:20",
-          1398
-        ],
-        [
-          "13:25",
-          1398
-        ],
-        [
-          "13:30",
-          1401
-        ],
-        [
-          "13:45",
-          1401
-        ],
-        [
-          "13:50",
-          1401
-        ],
-        [
-          "13:55",
-          1406
-        ],
-        [
-          "14:10",
-          1405
-        ],
-        [
-          "14:20",
-          1406
-        ],
-        [
-          "14:45",
-          1407
-        ],
-        [
-          "14:50",
-          1407
-        ],
-        [
-          "14:55",
-          1409
-        ],
-        [
-          "15:00",
-          1416
+          "09:06",
+          1408
         ]
       ],
       "daily": [
-        [
-          "12/02",
-          1078
-        ],
         [
           "12/03",
           1075
@@ -348,6 +128,10 @@
         [
           "12/22",
           1416
+        ],
+        [
+          "12/23",
+          1408
         ]
       ],
       "headlines": [
@@ -395,262 +179,30 @@
       "currency": "KRW"
     },
     "003670": {
-      "price": 173800,
-      "prevClose": 175800,
-      "change": -2000,
-      "changePct": -1.14,
-      "open": 175500,
-      "high": 176000,
-      "low": 170800,
-      "volume": 218296,
+      "price": 176700,
+      "prevClose": 173800,
+      "change": 2900,
+      "changePct": 1.67,
+      "open": 175200,
+      "high": 178300,
+      "low": 175100,
+      "volume": 9295,
       "currency": "KRW",
       "intraday": [
         [
-          "10:05",
-          172700
+          "09:00",
+          175200
         ],
         [
-          "10:10",
-          173000
+          "09:05",
+          176200
         ],
         [
-          "10:15",
-          174100
-        ],
-        [
-          "10:20",
-          174000
-        ],
-        [
-          "10:25",
-          174000
-        ],
-        [
-          "10:30",
-          173300
-        ],
-        [
-          "10:35",
-          173600
-        ],
-        [
-          "10:40",
-          174000
-        ],
-        [
-          "10:45",
-          174200
-        ],
-        [
-          "10:50",
-          174900
-        ],
-        [
-          "10:55",
-          174300
-        ],
-        [
-          "11:00",
-          174400
-        ],
-        [
-          "11:05",
-          174200
-        ],
-        [
-          "11:10",
-          174300
-        ],
-        [
-          "11:15",
-          174100
-        ],
-        [
-          "11:20",
-          173700
-        ],
-        [
-          "11:25",
-          173700
-        ],
-        [
-          "11:30",
-          173600
-        ],
-        [
-          "11:35",
-          173600
-        ],
-        [
-          "11:40",
-          173500
-        ],
-        [
-          "11:45",
-          173600
-        ],
-        [
-          "11:50",
-          173500
-        ],
-        [
-          "11:55",
-          173800
-        ],
-        [
-          "12:00",
-          173500
-        ],
-        [
-          "12:05",
-          173500
-        ],
-        [
-          "12:10",
-          173400
-        ],
-        [
-          "12:15",
-          173600
-        ],
-        [
-          "12:20",
-          173900
-        ],
-        [
-          "12:25",
-          174000
-        ],
-        [
-          "12:30",
-          174300
-        ],
-        [
-          "12:35",
-          174300
-        ],
-        [
-          "12:40",
-          173600
-        ],
-        [
-          "12:45",
-          173500
-        ],
-        [
-          "12:50",
-          173100
-        ],
-        [
-          "12:55",
-          173200
-        ],
-        [
-          "13:00",
-          173300
-        ],
-        [
-          "13:05",
-          173000
-        ],
-        [
-          "13:10",
-          172900
-        ],
-        [
-          "13:15",
-          172800
-        ],
-        [
-          "13:20",
-          173200
-        ],
-        [
-          "13:25",
-          173000
-        ],
-        [
-          "13:30",
-          173100
-        ],
-        [
-          "13:35",
-          173300
-        ],
-        [
-          "13:40",
-          173900
-        ],
-        [
-          "13:45",
-          174000
-        ],
-        [
-          "13:50",
-          174100
-        ],
-        [
-          "13:55",
-          174100
-        ],
-        [
-          "14:00",
-          173400
-        ],
-        [
-          "14:05",
-          173200
-        ],
-        [
-          "14:10",
-          173300
-        ],
-        [
-          "14:15",
-          173200
-        ],
-        [
-          "14:20",
-          172800
-        ],
-        [
-          "14:25",
-          173000
-        ],
-        [
-          "14:30",
-          172900
-        ],
-        [
-          "14:35",
-          173000
-        ],
-        [
-          "14:40",
-          173200
-        ],
-        [
-          "14:45",
-          173100
-        ],
-        [
-          "14:50",
-          173500
-        ],
-        [
-          "14:55",
-          173300
-        ],
-        [
-          "15:00",
-          173800
+          "09:06",
+          176700
         ]
       ],
       "daily": [
-        [
-          "12/02",
-          184500
-        ],
         [
           "12/03",
           190000
@@ -706,13 +258,17 @@
         [
           "12/22",
           173800
+        ],
+        [
+          "12/23",
+          176700
         ]
       ],
       "exchange": "KOSPI",
       "ticker": "003670",
       "name": "포스코퓨처엠",
       "sector": "2차전지",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
         {
           "date": "12.22",
@@ -739,20 +295,20 @@
           "reading": "중립적인 최신 헤드라인이야. 흐름 파악용으로 가볍게 참고해."
         },
         {
+          "date": "11.30",
+          "publisher": "데일리바이트",
+          "title": "포스코퓨처엠(003670) 11월 4주차 리포트",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscXh2QTdjeGdHSDJhVy13ZzUxU0puaFJkMHNQUXlxTVg3aS1SUFhGX1hmZFhxbVhWLVVPSU00bGJybkZHcjM1MTJNTk1lTnNVYTUwM25MT1FuWHFBb2h0Ukk5dHRLYlUzZGpFOGNyLWVic283NWx2RV9Uay1ycWs?oc=5",
+          "tone": "neutral",
+          "reading": "중립적인 최신 헤드라인이야. 흐름 파악용으로 가볍게 참고해."
+        },
+        {
           "date": "12.21",
           "publisher": "재경일보",
           "title": "[특징주] 포스코퓨처엠, 17만원대로 하락세",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoajFUTHFkbzJuOXFKYzlsOGpzcFZQeU4wMWpDR25vZ20zX2pZS1hqS3prWE9xdDRPTndJVjBfZnRyLU9ZRlZJS1R5dw?oc=5",
           "tone": "bad",
           "reading": "주의가 필요한 키워드가 있어. 원문에서 실제 영향 범위를 체크해."
-        },
-        {
-          "date": "10.23",
-          "publisher": "데일리바이트(DAILY BYTE)",
-          "title": "포스코퓨처엠 003670 주가와 핵심 뉴스 | 리틀빗",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yYzZSMFVsVERYWHlIV2ItTE5od0FJdy1oTnB6d0NQeXM5VG1yc1ZLc3ZnaVZaSDdfUXRHYV9ZMXlMM243T1VNVTJTOEs5VnhGWGVHUzdOS242NDR1ZkxidVhuYW1HM0xBM2NDdHd3?oc=5",
-          "tone": "neutral",
-          "reading": "중립적인 최신 헤드라인이야. 흐름 파악용으로 가볍게 참고해."
         }
       ]
     },
@@ -764,7 +320,7 @@
       "open": 34.79,
       "high": 35.33,
       "low": 32.44,
-      "volume": 40881409,
+      "volume": 32715230,
       "currency": "USD",
       "intraday": [
         [
@@ -1074,7 +630,7 @@
       "ticker": "IONQ",
       "name": "아이온큐",
       "sector": "양자컴퓨팅",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
         {
           "date": "12.22",
@@ -1119,262 +675,30 @@
       ]
     },
     "247540": {
-      "price": 96300,
-      "prevClose": 100000,
-      "change": -3700,
-      "changePct": -3.7,
-      "open": 99800,
-      "high": 100500,
-      "low": 95200,
-      "volume": 172216,
+      "price": 97000,
+      "prevClose": 96300,
+      "change": 700,
+      "changePct": 0.73,
+      "open": 97200,
+      "high": 98300,
+      "low": 96100,
+      "volume": 6069,
       "currency": "KRW",
       "intraday": [
         [
-          "10:05",
-          96000
-        ],
-        [
-          "10:10",
-          96300
-        ],
-        [
-          "10:15",
+          "09:00",
           96600
         ],
         [
-          "10:20",
-          96600
-        ],
-        [
-          "10:25",
+          "09:05",
           96800
         ],
         [
-          "10:30",
-          96300
-        ],
-        [
-          "10:35",
-          96300
-        ],
-        [
-          "10:40",
-          96700
-        ],
-        [
-          "10:45",
-          96900
-        ],
-        [
-          "10:50",
-          96900
-        ],
-        [
-          "10:55",
-          96800
-        ],
-        [
-          "11:00",
-          97100
-        ],
-        [
-          "11:05",
-          97100
-        ],
-        [
-          "11:10",
-          97100
-        ],
-        [
-          "11:15",
-          97100
-        ],
-        [
-          "11:20",
-          96900
-        ],
-        [
-          "11:25",
-          96900
-        ],
-        [
-          "11:30",
-          96700
-        ],
-        [
-          "11:35",
-          96800
-        ],
-        [
-          "11:40",
-          96800
-        ],
-        [
-          "11:45",
-          96800
-        ],
-        [
-          "11:50",
-          97100
-        ],
-        [
-          "11:55",
-          97400
-        ],
-        [
-          "12:00",
+          "09:06",
           97000
-        ],
-        [
-          "12:05",
-          96900
-        ],
-        [
-          "12:10",
-          97000
-        ],
-        [
-          "12:15",
-          97100
-        ],
-        [
-          "12:20",
-          97100
-        ],
-        [
-          "12:25",
-          97200
-        ],
-        [
-          "12:30",
-          97400
-        ],
-        [
-          "12:35",
-          97300
-        ],
-        [
-          "12:40",
-          97000
-        ],
-        [
-          "12:45",
-          97000
-        ],
-        [
-          "12:50",
-          96800
-        ],
-        [
-          "12:55",
-          96800
-        ],
-        [
-          "13:00",
-          96900
-        ],
-        [
-          "13:05",
-          97000
-        ],
-        [
-          "13:10",
-          96900
-        ],
-        [
-          "13:15",
-          96500
-        ],
-        [
-          "13:20",
-          96500
-        ],
-        [
-          "13:25",
-          96400
-        ],
-        [
-          "13:30",
-          96500
-        ],
-        [
-          "13:35",
-          96300
-        ],
-        [
-          "13:40",
-          97000
-        ],
-        [
-          "13:45",
-          97100
-        ],
-        [
-          "13:50",
-          97100
-        ],
-        [
-          "13:55",
-          97100
-        ],
-        [
-          "14:00",
-          96500
-        ],
-        [
-          "14:05",
-          96400
-        ],
-        [
-          "14:10",
-          96300
-        ],
-        [
-          "14:15",
-          96400
-        ],
-        [
-          "14:20",
-          96100
-        ],
-        [
-          "14:25",
-          96200
-        ],
-        [
-          "14:30",
-          96100
-        ],
-        [
-          "14:35",
-          96100
-        ],
-        [
-          "14:40",
-          96200
-        ],
-        [
-          "14:45",
-          96100
-        ],
-        [
-          "14:50",
-          96300
-        ],
-        [
-          "14:55",
-          96300
-        ],
-        [
-          "15:00",
-          96300
         ]
       ],
       "daily": [
-        [
-          "12/02",
-          91400
-        ],
         [
           "12/03",
           95400
@@ -1430,13 +754,17 @@
         [
           "12/22",
           96300
+        ],
+        [
+          "12/23",
+          97000
         ]
       ],
       "exchange": "KOSDAQ",
       "ticker": "247540",
       "name": "에코프로비엠",
       "sector": "2차전지",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
         {
           "date": "11.10",
@@ -1481,262 +809,30 @@
       ]
     },
     "005490": {
-      "price": 273500,
+      "price": 280500,
       "prevClose": 273500,
-      "change": 0,
-      "changePct": 0.0,
-      "open": 275500,
-      "high": 277000,
-      "low": 272500,
-      "volume": 121521,
+      "change": 7000,
+      "changePct": 2.56,
+      "open": 278500,
+      "high": 281500,
+      "low": 278500,
+      "volume": 9058,
       "currency": "KRW",
       "intraday": [
         [
-          "10:05",
-          273000
+          "09:00",
+          279500
         ],
         [
-          "10:10",
-          273500
+          "09:05",
+          280500
         ],
         [
-          "10:15",
-          274500
-        ],
-        [
-          "10:20",
-          274500
-        ],
-        [
-          "10:25",
-          274500
-        ],
-        [
-          "10:30",
-          275000
-        ],
-        [
-          "10:35",
-          274500
-        ],
-        [
-          "10:40",
-          275000
-        ],
-        [
-          "10:45",
-          275500
-        ],
-        [
-          "10:50",
-          275500
-        ],
-        [
-          "10:55",
-          275000
-        ],
-        [
-          "11:00",
-          275500
-        ],
-        [
-          "11:05",
-          275000
-        ],
-        [
-          "11:10",
-          274500
-        ],
-        [
-          "11:15",
-          275000
-        ],
-        [
-          "11:20",
-          274500
-        ],
-        [
-          "11:25",
-          274500
-        ],
-        [
-          "11:30",
-          274500
-        ],
-        [
-          "11:35",
-          275000
-        ],
-        [
-          "11:40",
-          274000
-        ],
-        [
-          "11:45",
-          274500
-        ],
-        [
-          "11:50",
-          274000
-        ],
-        [
-          "11:55",
-          275000
-        ],
-        [
-          "12:00",
-          273500
-        ],
-        [
-          "12:05",
-          274000
-        ],
-        [
-          "12:10",
-          274500
-        ],
-        [
-          "12:15",
-          274500
-        ],
-        [
-          "12:20",
-          275000
-        ],
-        [
-          "12:25",
-          275000
-        ],
-        [
-          "12:30",
-          275000
-        ],
-        [
-          "12:35",
-          275000
-        ],
-        [
-          "12:40",
-          275000
-        ],
-        [
-          "12:45",
-          274500
-        ],
-        [
-          "12:50",
-          274500
-        ],
-        [
-          "12:55",
-          274000
-        ],
-        [
-          "13:00",
-          274000
-        ],
-        [
-          "13:05",
-          273500
-        ],
-        [
-          "13:10",
-          273500
-        ],
-        [
-          "13:15",
-          273500
-        ],
-        [
-          "13:20",
-          273500
-        ],
-        [
-          "13:25",
-          274000
-        ],
-        [
-          "13:30",
-          274000
-        ],
-        [
-          "13:35",
-          274500
-        ],
-        [
-          "13:40",
-          275000
-        ],
-        [
-          "13:45",
-          275000
-        ],
-        [
-          "13:50",
-          275000
-        ],
-        [
-          "13:55",
-          274500
-        ],
-        [
-          "14:00",
-          274000
-        ],
-        [
-          "14:05",
-          274000
-        ],
-        [
-          "14:10",
-          273500
-        ],
-        [
-          "14:15",
-          274000
-        ],
-        [
-          "14:20",
-          274000
-        ],
-        [
-          "14:25",
-          273500
-        ],
-        [
-          "14:30",
-          274000
-        ],
-        [
-          "14:35",
-          273500
-        ],
-        [
-          "14:40",
-          274000
-        ],
-        [
-          "14:45",
-          274000
-        ],
-        [
-          "14:50",
-          274500
-        ],
-        [
-          "14:55",
-          273500
-        ],
-        [
-          "15:00",
-          273500
+          "09:06",
+          280500
         ]
       ],
       "daily": [
-        [
-          "12/02",
-          259000
-        ],
         [
           "12/03",
           269000
@@ -1792,13 +888,17 @@
         [
           "12/22",
           273500
+        ],
+        [
+          "12/23",
+          280500
         ]
       ],
       "exchange": "KOSPI",
       "ticker": "005490",
       "name": "POSCO홀딩스",
       "sector": "철강·소재",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
         {
           "date": "12.17",
@@ -1843,262 +943,30 @@
       ]
     },
     "462010": {
-      "price": 4265,
-      "prevClose": 4375,
-      "change": -110,
-      "changePct": -2.51,
-      "open": 4380,
-      "high": 4380,
-      "low": 4250,
-      "volume": 1876904,
+      "price": 4340,
+      "prevClose": 4265,
+      "change": 75,
+      "changePct": 1.76,
+      "open": 4315,
+      "high": 4365,
+      "low": 4305,
+      "volume": 103951,
       "currency": "KRW",
       "intraday": [
         [
-          "10:05",
-          4275
-        ],
-        [
-          "10:10",
-          4285
-        ],
-        [
-          "10:15",
-          4295
-        ],
-        [
-          "10:20",
-          4295
-        ],
-        [
-          "10:25",
-          4295
-        ],
-        [
-          "10:30",
-          4290
-        ],
-        [
-          "10:35",
-          4290
-        ],
-        [
-          "10:40",
-          4305
-        ],
-        [
-          "10:45",
-          4305
-        ],
-        [
-          "10:50",
-          4315
-        ],
-        [
-          "10:55",
-          4300
-        ],
-        [
-          "11:00",
+          "09:00",
           4310
         ],
         [
-          "11:05",
-          4305
+          "09:05",
+          4325
         ],
         [
-          "11:10",
-          4305
-        ],
-        [
-          "11:15",
-          4305
-        ],
-        [
-          "11:20",
-          4305
-        ],
-        [
-          "11:25",
-          4295
-        ],
-        [
-          "11:30",
-          4295
-        ],
-        [
-          "11:35",
-          4295
-        ],
-        [
-          "11:40",
-          4300
-        ],
-        [
-          "11:45",
-          4290
-        ],
-        [
-          "11:50",
-          4295
-        ],
-        [
-          "11:55",
-          4305
-        ],
-        [
-          "12:00",
-          4295
-        ],
-        [
-          "12:05",
-          4290
-        ],
-        [
-          "12:10",
-          4295
-        ],
-        [
-          "12:15",
-          4300
-        ],
-        [
-          "12:20",
-          4295
-        ],
-        [
-          "12:25",
-          4310
-        ],
-        [
-          "12:30",
-          4310
-        ],
-        [
-          "12:35",
-          4310
-        ],
-        [
-          "12:40",
-          4300
-        ],
-        [
-          "12:45",
-          4300
-        ],
-        [
-          "12:50",
-          4285
-        ],
-        [
-          "12:55",
-          4295
-        ],
-        [
-          "13:00",
-          4300
-        ],
-        [
-          "13:05",
-          4290
-        ],
-        [
-          "13:10",
-          4290
-        ],
-        [
-          "13:15",
-          4275
-        ],
-        [
-          "13:20",
-          4285
-        ],
-        [
-          "13:25",
-          4285
-        ],
-        [
-          "13:30",
-          4285
-        ],
-        [
-          "13:35",
-          4285
-        ],
-        [
-          "13:40",
-          4305
-        ],
-        [
-          "13:45",
-          4310
-        ],
-        [
-          "13:50",
-          4310
-        ],
-        [
-          "13:55",
-          4310
-        ],
-        [
-          "14:00",
-          4290
-        ],
-        [
-          "14:05",
-          4285
-        ],
-        [
-          "14:10",
-          4285
-        ],
-        [
-          "14:15",
-          4290
-        ],
-        [
-          "14:20",
-          4280
-        ],
-        [
-          "14:25",
-          4280
-        ],
-        [
-          "14:30",
-          4280
-        ],
-        [
-          "14:35",
-          4280
-        ],
-        [
-          "14:40",
-          4290
-        ],
-        [
-          "14:45",
-          4280
-        ],
-        [
-          "14:50",
-          4285
-        ],
-        [
-          "14:55",
-          4295
-        ],
-        [
-          "15:00",
-          4265
+          "09:06",
+          4340
         ]
       ],
       "daily": [
-        [
-          "12/02",
-          4175
-        ],
         [
           "12/03",
           4350
@@ -2154,13 +1022,17 @@
         [
           "12/22",
           4265
+        ],
+        [
+          "12/23",
+          4340
         ]
       ],
       "exchange": "KOSPI",
       "ticker": "462010",
       "name": "TIGER 2차전지소재Fn",
       "sector": "ETF·2차전지",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
         {
           "date": "03.31",
@@ -2195,10 +1067,10 @@
           "reading": "중립적인 최신 헤드라인이야. 흐름 파악용으로 가볍게 참고해."
         },
         {
-          "date": "02.09",
-          "publisher": "파이낸셜뉴스",
-          "title": "인터넷·로봇 업종 'AI 훈풍’… 이차전지는 ‘트럼프 리스크’[ETF 스퀘어]",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kSEFTUXRSQnQwd09vX0c3UVpSa1dJc3ZFNnFyd3BtSWJfa3dXSGxPWXhyN0lRSU1kLWo5UDNQb1hOcTZIcHZLeXp0U2hQOTVhX25QT01FdzBGQQ?oc=5",
+          "date": "06.26",
+          "publisher": "조세플러스",
+          "title": "미래에셋, ‘TIGER 미국나스닥100+15%프리미엄초단기 ETF’ 역대 ETF 상장일 개인 순매수 1위",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5idWtMc2d6ZmE2ZnVUMzNsa0c5N2l4M0xONE9ncGowOFhwMHl2M0tGZG9oNktocFh5dTYwWk9sWnN3OXVWeFB4SGVoZzRSZG1tZXAxazhqcEHSAVNBVV95cUxPYUsxdlNMOVBrN1EzN1ZkNEkwZ2hSRnczT2ZXelFyV3N5WHEwNGNRQUFYa2UxX0RHbDBZb0V1SEZhU29CdS11dlFfak8wUzFicmRUbw?oc=5",
           "tone": "neutral",
           "reading": "중립적인 최신 헤드라인이야. 흐름 파악용으로 가볍게 참고해."
         }
@@ -2212,7 +1084,7 @@
       "open": 45.8,
       "high": 46.66,
       "low": 44.67,
-      "volume": 5497922,
+      "volume": 8067300,
       "currency": "USD",
       "intraday": [
         [
@@ -2445,7 +1317,7 @@
         ],
         [
           "05:50",
-          46.4
+          46.41
         ],
         [
           "05:55",
@@ -2522,7 +1394,7 @@
       "ticker": "CRCL",
       "name": "서클 인터넷 그룹",
       "sector": "핀테크",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
         {
           "date": "12.19",
@@ -2571,10 +1443,10 @@
       "prevClose": 151.77,
       "change": -1.42,
       "changePct": -0.94,
-      "open": 151.04,
+      "open": 151.02,
       "high": 152.6,
       "low": 146.95,
-      "volume": 122133066,
+      "volume": 291341958,
       "currency": "USD",
       "intraday": [
         [
@@ -2884,8 +1756,16 @@
       "ticker": "SPCX",
       "name": "스페이스X",
       "sector": "우주항공",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
+        {
+          "date": "12.21",
+          "publisher": "연합인포맥스",
+          "title": "스페이스X, 美 어린이 920만명 '트럼프 계좌'에 주식 총 2주 배정",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWjRmLUFaVVZqend6SUtkVDN6dGxxczdfWFFEVGtsSGpCTlZFNUU5NjgwYnF2NVJhT2phSHR3UFBhRWJiMDF6Y1V0aW1oWUM0ZVhkVUF2ZWFmQlB0aHk5aU14V0p6dmFUUGdpLVMxU3g?oc=5",
+          "tone": "neutral",
+          "reading": "중립적인 최신 헤드라인이야. 흐름 파악용으로 가볍게 참고해."
+        },
         {
           "date": "12.22",
           "publisher": "OBC 뉴스",
@@ -2901,14 +1781,6 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ycDBGWEpER1JQUlRNZFdwN0IxMk4wN3NBb2NVcGxXbENNNHdtNmMzN3plQzhLVkl0ZTlXY3NBQzd1Y1lxcndFZmdJQm5Eb0pRd1Q2aW1DeEJ6bzdId05Ick0teWQtNW51NjktMmMzRHJBZlppSmRXYVZn?oc=5",
           "tone": "bad",
           "reading": "주의가 필요한 키워드가 있어. 원문에서 실제 영향 범위를 체크해."
-        },
-        {
-          "date": "12.01",
-          "publisher": "연합인포맥스",
-          "title": "테슬라·스페이스X 합병 가시화…투자자가 주목할 세 가지는",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ENkxOQWNkTzM4OURSWHhFUWVUZXlnOWZtaW1ueHd4N1MyLVdtTG9rVHZFRThoRnp4OG9USExUSVkyNEZuTFhHN1VpZGxvdVB3SDlTLXdNRWNLUm4zU0RTaTEzeTJ3eWV6TnpmVElwNWg?oc=5",
-          "tone": "neutral",
-          "reading": "중립적인 최신 헤드라인이야. 흐름 파악용으로 가볍게 참고해."
         },
         {
           "date": "12.18",
@@ -2936,7 +1808,7 @@
       "open": 23.6,
       "high": 23.76,
       "low": 23.39,
-      "volume": 1285128,
+      "volume": 1285092,
       "currency": "USD",
       "intraday": [
         [
@@ -3246,7 +2118,7 @@
       "ticker": "AIPO",
       "name": "AIPO (AI·전력 인프라 ETF)",
       "sector": "ETF·AI 인프라",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
         {
           "date": "07.17",
@@ -3298,7 +2170,7 @@
       "open": 59.82,
       "high": 60.6,
       "low": 56.06,
-      "volume": 15087555,
+      "volume": 15086458,
       "currency": "USD",
       "intraday": [
         [
@@ -3499,7 +2371,7 @@
         ],
         [
           "05:10",
-          56.35
+          56.34
         ],
         [
           "05:15",
@@ -3608,10 +2480,10 @@
       "ticker": "RKLB",
       "name": "로켓 랩",
       "sector": "우주항공",
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "headlines": [
         {
-          "date": "12.22",
+          "date": "12.21",
           "publisher": "Mitrade",
           "title": "로켓랩(RKLB) 주가 전망 2026: 평균 목표가 91달러, 수주잔고 100회 돌파",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdDExZi1aT3NJYzZlUUEwT1hkb0xmaE44SDMwMnJESHoyYTdmeF9hbG1IN2tnYzh3cENUMXpKeXFWclJBZ2dySkY4eW52NlJCMGpJcFNub3BaaWc3ZDRmNDJEVGpRc1hlVEd6bFNYeF9nXzFHcFpyMmxHTFBnRV9DRTlkcHA4SXpfMEVV?oc=5",
@@ -3696,11 +2568,11 @@
     },
     "105560": {
       "date": "12.16",
-      "publisher": "파이낸스투데이",
-      "title": "KB금융, 7,000억 원 자기주식 취득 신탁계약 해지…4,132,389주 소각 예정",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SY3pueW1BWE9JV1pzV3c1ejJHWGh1MFFkdzgtWUhwTGRIRHBHV0N1MkNMZ1NZZkRIb1lkeU9QRlpxMDV5ZVh2d2xhYmJ6WlA0czRhX1A4aVVCQWhxMkRyV2xxOWRmSzA?oc=5",
-      "tone": "good",
-      "fact": "KB금융, 7,000억 원 자기주식 취득 신탁계약 해지…4,132,389주 소각 예정"
+      "publisher": "연합뉴스",
+      "title": "키움증권 \"KB금융, 역대 최대 실적·주주환원율 60% 임박\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cnRiMXhUMmctdWpvaXFfRjMtVzdIS0pCZ2QwUzZ6T0l0SVdXcE45TzZxOWZEczFkcHV0anl0ZzdCaFJSbGxSdDlwb2U4a3pXV2lfZGFnNnZ2VFnSAWBBVV95cUxOajBZbXRLcVF1RlBOYnVzTHpvdW1JREdXbVFxNEJweXR4MG4tMW5oanQ4bEFkXzB4OG54TEstbFdDSFhQUjI4ZnR1aHloUTFkbG9pUnY4R0dpamNlR3VVVVU?oc=5",
+      "tone": "neutral",
+      "fact": "키움증권 \"KB금융, 역대 최대 실적·주주환원율 60% 임박\""
     },
     "AAPL": {
       "date": "10.30",
@@ -3793,57 +2665,6 @@
   },
   "discover": [
     {
-      "t": "006400",
-      "n": "삼성SDI",
-      "m": "KR",
-      "s": "2차전지",
-      "r": 2,
-      "what": "전기차·ESS용 배터리 셀 제조사",
-      "price": 441000,
-      "currency": "KRW",
-      "changePct": -6.17,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "AI주식상승확률분석 : 삼성SDI (006400) 주가 전망과 상승확률 분석",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LV0xCc2lTQWhrb251eHBaUFBWNGM1Z3JtX3EzVFU5TnF6cTFkX3BHM2lSNlBmcmNQNUdmNm1iN1RoaHdVQU8tSUJwWlVyakIxcVZIME9XREhBbmVPd1p1bQ?oc=5",
-      "newsDate": "09.07",
-      "newsPublisher": "Investing.com 한국어",
-      "tone": "good"
-    },
-    {
-      "t": "000660",
-      "n": "SK하이닉스",
-      "m": "KR",
-      "s": "반도체·AI",
-      "r": 2,
-      "what": "HBM 등 AI용 메모리 반도체 주력 기업",
-      "price": 1182000,
-      "currency": "KRW",
-      "changePct": -5.21,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "AI주식상승확률분석 : SK하이닉스 (000660) 주가 전망과 상승확률 분석",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTd0tlQVhYZG93OWFQRnFVa3NFbEtyV1lZdUc5RnZESUJBMHg3OEFwblM5OTRseG5CdGU1WFFabjBUZXJPclJIRGpIaUtjczZSLUxwX0hFTU9rekRWZlVCMQ?oc=5",
-      "newsDate": "12.08",
-      "newsPublisher": "Investing.com 한국어",
-      "tone": "good"
-    },
-    {
-      "t": "041510",
-      "n": "에스엠",
-      "m": "KR",
-      "s": "미디어·엔터",
-      "r": 2,
-      "what": "K-팝 음반·공연·IP 사업 중심 엔터사",
-      "price": 91100,
-      "currency": "KRW",
-      "changePct": 4.71,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "[MK 골든크로스 돌파종목 : 국일신동(060480) & 에스엠(041510)]",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4weklTQnpMZ0pLNDhBU2dpUExQbzBxMkdQanVKLTNDX2xmQV91cU8yZ2g3aEVPcnUwUk9HSkIyQ2NfVDJoZUpKaHVTODZyUEVFTFE?oc=5",
-      "newsDate": "11.19",
-      "newsPublisher": "매일경제 마켓",
-      "tone": "good"
-    },
-    {
       "t": "NVDA",
       "n": "엔비디아",
       "m": "US",
@@ -3853,11 +2674,96 @@
       "price": 134.93,
       "currency": "USD",
       "changePct": -4.6,
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "newsTitle": "엔비디아(NVDA) 주가 전망: CEO 리스크와 사상 최대 실적이 맞붙은 국면",
       "newsUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNEpBRExFbHJicmhHMjdfMGlaVmNpU0gwVThIYkFjZFhIMFYxd29VQzBLQlNyYjhyWVJkNWh1MVZxai0tR3pRcDZleVVQSlpiSGF0TEFzaURJaS1nQ3lyVWlVdHBuN1VMc0xLVnpPYTlGcnMyaHdDd0I3aTNzSWh0YjhBOW9iQQ?oc=5",
       "newsDate": "12.17",
       "newsPublisher": "Mitrade",
+      "tone": "neutral"
+    },
+    {
+      "t": "005930",
+      "n": "삼성전자",
+      "m": "KR",
+      "s": "반도체·AI",
+      "r": 1,
+      "what": "메모리 반도체·스마트폰·가전 글로벌 대표 기업",
+      "price": 183400,
+      "currency": "KRW",
+      "changePct": 2.52,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "[생생한 주식쇼 생쇼] 삼성전자(005930) 실적 발표 이후, 하반기 순환매 장세 대비 전략",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KZ09aUUFyN0dwUXJiUngzaFdfZlVoNkJ6Yzl5S2JjeWl2Z25IejhXZWo5T2ZlS0REU3lNcEk2UWFsb2MyaXNfQWZEc3lITmtqaVE?oc=5",
+      "newsDate": "07.07",
+      "newsPublisher": "매일경제 마켓",
+      "tone": "neutral"
+    },
+    {
+      "t": "005380",
+      "n": "현대차",
+      "m": "KR",
+      "s": "자동차",
+      "r": 1,
+      "what": "글로벌 완성차·전기차·하이브리드 제조사",
+      "price": 323000,
+      "currency": "KRW",
+      "changePct": 2.22,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "국내 첫 '수소전기 저상 광역버스'!AI가 분석해주는 현대차 (005380) 상승확률은?",
+      "newsUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeFZremhFdF9UVVZ4a3ZKaFNQSmtMWkNGbWI5djV4SjMtZlBtOERwbXVkTTZ3S3ZtQjFILWpOb2c0c09MVlp3aERHdzdLWlBxcXlyWlN0Y1l4VkxRdWUtOWlaWHlKQlY0ZGJBemk2TmV4UGZTb21LTEYzbEtwY2xFM2p5WVhJUQ?oc=5",
+      "newsDate": "12.22",
+      "newsPublisher": "네이버 프리미엄콘텐츠",
+      "tone": "good"
+    },
+    {
+      "t": "105560",
+      "n": "KB금융",
+      "m": "KR",
+      "s": "금융·배당",
+      "r": 1,
+      "what": "국내 대표 금융지주·배당 관심주",
+      "price": 143200,
+      "currency": "KRW",
+      "changePct": 2.21,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "키움증권 \"KB금융, 역대 최대 실적·주주환원율 60% 임박\"",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cnRiMXhUMmctdWpvaXFfRjMtVzdIS0pCZ2QwUzZ6T0l0SVdXcE45TzZxOWZEczFkcHV0anl0ZzdCaFJSbGxSdDlwb2U4a3pXV2lfZGFnNnZ2VFnSAWBBVV95cUxOajBZbXRLcVF1RlBOYnVzTHpvdW1JREdXbVFxNEJweXR4MG4tMW5oanQ4bEFkXzB4OG54TEstbFdDSFhQUjI4ZnR1aHloUTFkbG9pUnY4R0dpamNlR3VVVVU?oc=5",
+      "newsDate": "12.16",
+      "newsPublisher": "연합뉴스",
+      "tone": "neutral"
+    },
+    {
+      "t": "000660",
+      "n": "SK하이닉스",
+      "m": "KR",
+      "s": "반도체·AI",
+      "r": 2,
+      "what": "HBM 등 AI용 메모리 반도체 주력 기업",
+      "price": 1203000,
+      "currency": "KRW",
+      "changePct": 1.78,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "AI주식상승확률분석 : SK하이닉스 (000660) 주가 전망과 상승확률 분석",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTd0tlQVhYZG93OWFQRnFVa3NFbEtyV1lZdUc5RnZESUJBMHg3OEFwblM5OTRseG5CdGU1WFFabjBUZXJPclJIRGpIaUtjczZSLUxwX0hFTU9rekRWZlVCMQ?oc=5",
+      "newsDate": "12.08",
+      "newsPublisher": "Investing.com 한국어",
+      "tone": "good"
+    },
+    {
+      "t": "035760",
+      "n": "CJ ENM",
+      "m": "KR",
+      "s": "미디어·엔터",
+      "r": 2,
+      "what": "방송·영화·음악·커머스 종합 콘텐츠 기업",
+      "price": 45050,
+      "currency": "KRW",
+      "changePct": 1.69,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "CJ ENM Co. Ltd. 주가 전망: 오늘, 내일, 다음 주 (035760/KRW)",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzVzN01wWV9GOUs1eTg3eHpEb1FHaUhNd2wzdTlKWk9SYWV0QWNqYS1WclFFb2lsbU1nZFdKSlhCcV90ZmFWcmx6elNfckJPUzBGZ0E4a2QxbGNjT1BWSmgxWkIwVHozSVF5c1c4SnRHMnhld3hZaGZudFI2aFA4WmhB?oc=5",
+      "newsDate": "12.19",
+      "newsPublisher": "Traders Union",
       "tone": "neutral"
     },
     {
@@ -3867,65 +2773,14 @@
       "s": "우주항공",
       "r": 2,
       "what": "항공엔진·방산·우주발사체 핵심 기업",
-      "price": 726000,
+      "price": 737000,
       "currency": "KRW",
-      "changePct": 3.86,
-      "updatedAt": "2026-12-23 07:00 KST",
+      "changePct": 1.52,
+      "updatedAt": "2026-12-23 09:26 KST",
       "newsTitle": "누리호 성공에도 한화에어로 8% 급락…80만 원대로 [이런국장 저런주식]",
       "newsUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLWjVCSUtiME5wRjQ1eHV6ZzJsdWJvQVFaTjNHVW9ESDNfaHRLOWt2azZNcWZUUEdYT1c1TnY3M3c4QzdRSmtKNFhKTGFHU1ZKNjBISUVrdw?oc=5",
       "newsDate": "10.08",
       "newsPublisher": "서울경제",
-      "tone": "bad"
-    },
-    {
-      "t": "005930",
-      "n": "삼성전자",
-      "m": "KR",
-      "s": "반도체·AI",
-      "r": 1,
-      "what": "메모리 반도체·스마트폰·가전 글로벌 대표 기업",
-      "price": 178900,
-      "currency": "KRW",
-      "changePct": -3.61,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "[생생한 주식쇼 생쇼] 삼성전자(005930) 실적 발표 이후, 하반기 순환매 장세 대비 전략",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KZ09aUUFyN0dwUXJiUngzaFdfZlVoNkJ6Yzl5S2JjeWl2Z25IejhXZWo5T2ZlS0REU3lNcEk2UWFsb2MyaXNfQWZEc3lITmtqaVE?oc=5",
-      "newsDate": "07.07",
-      "newsPublisher": "매일경제 마켓",
-      "tone": "neutral"
-    },
-    {
-      "t": "068270",
-      "n": "셀트리온",
-      "m": "KR",
-      "s": "바이오",
-      "r": 2,
-      "what": "바이오시밀러·신약 개발 제약사",
-      "price": 213500,
-      "currency": "KRW",
-      "changePct": 2.89,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "상위 1%, 삼전·하닉 차익실현…셀트리온·반도체 장비株 담아 [주식 초고수는 지금]",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04aDBWWk9wcVpxTHlDOFQ0UU0wTmMxakJvdVdiYlN0cmJTRTBmVkJUT0prUUdsMTk0dWsyRDBKamk3MVFaODVXSE9DbHRHS3p5VVHSAVNBVV95cUxPSklwd0tnSEJEUjRDcElxSWxJWDNjY1FZZjhqeE03ZkhnbThuVWF4cWZwaVZBWktacm9NQm4yTzhzbExiRlVBc0JGaDFQd29FYTdRdw?oc=5",
-      "newsDate": "12.01",
-      "newsPublisher": "서울경제",
-      "tone": "neutral"
-    },
-    {
-      "t": "035900",
-      "n": "JYP Ent.",
-      "m": "KR",
-      "s": "미디어·엔터",
-      "r": 2,
-      "what": "글로벌 K-팝 아티스트 기획·제작사",
-      "price": 47100,
-      "currency": "KRW",
-      "changePct": 2.06,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "주가 부진 깊은 JYP Ent., 美 투자사는 왜 추가 베팅했나 [엔터코노미]",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xaGd6VVhhQ1JhN3c4M3FLazcwVE9OUUNlUF93TmpoWmQwdE5VcjZuQmQ1MWdtM0pId09rUnBkTzRSMnRNSWNwR1EwN1VGejFDSHczRVdVVWdGcXpCallR?oc=5",
-      "newsDate": "12.02",
-      "newsPublisher": "MTN 머니투데이방송",
       "tone": "bad"
     },
     {
@@ -3938,28 +2793,11 @@
       "price": 132.15,
       "currency": "USD",
       "changePct": 1.09,
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "newsTitle": "월트디즈니(DIS), 비용 절감으로 성장 재원 확보…생태계 확장 본격화-하나",
       "newsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pOUdSX2FoblN2Z0FqTDIxN3ZUTXRJUXpLQ3hOSXBQaGtzX3BHRDNxZXo3b0hTV1ByMll4OHRnSC1kN0Y5ZFpuQmJGeEJ5bkVaT3JCQzkxeDRqREF2OFlxNGJKNTdDNlZyeWJDSDR4UDZUSzVEV0E?oc=5",
       "newsDate": "11.19",
       "newsPublisher": "인포스탁데일리",
-      "tone": "good"
-    },
-    {
-      "t": "005380",
-      "n": "현대차",
-      "m": "KR",
-      "s": "자동차",
-      "r": 1,
-      "what": "글로벌 완성차·전기차·하이브리드 제조사",
-      "price": 316000,
-      "currency": "KRW",
-      "changePct": 0.64,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "국내 첫 '수소전기 저상 광역버스'!AI가 분석해주는 현대차 (005380) 상승확률은?",
-      "newsUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeFZremhFdF9UVVZ4a3ZKaFNQSmtMWkNGbWI5djV4SjMtZlBtOERwbXVkTTZ3S3ZtQjFILWpOb2c0c09MVlp3aERHdzdLWlBxcXlyWlN0Y1l4VkxRdWUtOWlaWHlKQlY0ZGJBemk2TmV4UGZTb21LTEYzbEtwY2xFM2p5WVhJUQ?oc=5",
-      "newsDate": "12.22",
-      "newsPublisher": "네이버 프리미엄콘텐츠",
       "tone": "good"
     },
     {
@@ -3969,10 +2807,10 @@
       "s": "플랫폼·인터넷",
       "r": 2,
       "what": "검색·쇼핑·웹툰·AI 국내 대표 플랫폼",
-      "price": 155800,
+      "price": 157100,
       "currency": "KRW",
-      "changePct": -0.51,
-      "updatedAt": "2026-12-23 07:00 KST",
+      "changePct": 0.83,
+      "updatedAt": "2026-12-23 09:26 KST",
       "newsTitle": "AI가 분석해주는 NAVER (035420) 상승확률은?",
       "newsUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYUNQTThZdDVjc0VlQ2pKZTk1VVloNEZtRGcyVjZHLWJhdjFDUFM4YzlVaTRJSmF6WDFvd25KWHFtZEowQlBCNDAxdzRSYWd6dFcwRUcxZWFaUUExT3phcEp0TExHYUlGWHZKZXRpQVo5alRwN1lwUms4T1dLSjBFT0dnVy1IUQ?oc=5",
       "newsDate": "08.21",
@@ -3980,20 +2818,54 @@
       "tone": "good"
     },
     {
-      "t": "035760",
-      "n": "CJ ENM",
+      "t": "035900",
+      "n": "JYP Ent.",
       "m": "KR",
       "s": "미디어·엔터",
       "r": 2,
-      "what": "방송·영화·음악·커머스 종합 콘텐츠 기업",
-      "price": 44300,
+      "what": "글로벌 K-팝 아티스트 기획·제작사",
+      "price": 47400,
       "currency": "KRW",
-      "changePct": 0.34,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "CJ ENM Co. Ltd. 주가 전망: 오늘, 내일, 다음 주 (035760/KRW)",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzVzN01wWV9GOUs1eTg3eHpEb1FHaUhNd2wzdTlKWk9SYWV0QWNqYS1WclFFb2lsbU1nZFdKSlhCcV90ZmFWcmx6elNfckJPUzBGZ0E4a2QxbGNjT1BWSmgxWkIwVHozSVF5c1c4SnRHMnhld3hZaGZudFI2aFA4WmhB?oc=5",
-      "newsDate": "12.19",
-      "newsPublisher": "Traders Union",
+      "changePct": 0.64,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "주가 부진 깊은 JYP Ent., 美 투자사는 왜 추가 베팅했나 [엔터코노미]",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xaGd6VVhhQ1JhN3c4M3FLazcwVE9OUUNlUF93TmpoWmQwdE5VcjZuQmQ1MWdtM0pId09rUnBkTzRSMnRNSWNwR1EwN1VGejFDSHczRVdVVWdGcXpCallR?oc=5",
+      "newsDate": "12.02",
+      "newsPublisher": "MTN 머니투데이방송",
+      "tone": "bad"
+    },
+    {
+      "t": "041510",
+      "n": "에스엠",
+      "m": "KR",
+      "s": "미디어·엔터",
+      "r": 2,
+      "what": "K-팝 음반·공연·IP 사업 중심 엔터사",
+      "price": 91600,
+      "currency": "KRW",
+      "changePct": 0.55,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "[MK 골든크로스 돌파종목 : 국일신동(060480) & 에스엠(041510)]",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4weklTQnpMZ0pLNDhBU2dpUExQbzBxMkdQanVKLTNDX2xmQV91cU8yZ2g3aEVPcnUwUk9HSkIyQ2NfVDJoZUpKaHVTODZyUEVFTFE?oc=5",
+      "newsDate": "11.19",
+      "newsPublisher": "매일경제 마켓",
+      "tone": "good"
+    },
+    {
+      "t": "068270",
+      "n": "셀트리온",
+      "m": "KR",
+      "s": "바이오",
+      "r": 2,
+      "what": "바이오시밀러·신약 개발 제약사",
+      "price": 214000,
+      "currency": "KRW",
+      "changePct": 0.23,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "상위 1%, 삼전·하닉 차익실현…셀트리온·반도체 장비株 담아 [주식 초고수는 지금]",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04aDBWWk9wcVpxTHlDOFQ0UU0wTmMxakJvdVdiYlN0cmJTRTBmVkJUT0prUUdsMTk0dWsyRDBKamk3MVFaODVXSE9DbHRHS3p5VVHSAVNBVV95cUxPSklwd0tnSEJEUjRDcElxSWxJWDNjY1FZZjhqeE03ZkhnbThuVWF4cWZwaVZBWktacm9NQm4yTzhzbExiRlVBc0JGaDFQd29FYTdRdw?oc=5",
+      "newsDate": "12.01",
+      "newsPublisher": "서울경제",
       "tone": "neutral"
     },
     {
@@ -4006,7 +2878,7 @@
       "price": 63.2,
       "currency": "USD",
       "changePct": 0.21,
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "newsTitle": "실적 호조에도 주가 떨어진 넷플릭스…무엇이 발목 잡았나",
       "newsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbk90M2tDVUxVVHB2NFBLODQ3MlhYSkxINVdjN2xfOXNLa0psc3R6R3hPS3Qyay1WTGU1WktJTDlqakFtWW9KcnFONlZaUjcxRHpFM1dyNHB4NWNZeEJfSE16b09BMU1yWGpFME5wTHA?oc=5",
       "newsDate": "10.21",
@@ -4023,12 +2895,29 @@
       "price": 341.54,
       "currency": "USD",
       "changePct": -0.14,
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "newsTitle": "애플 수석부사장 Jennifer Newstead, 주식 82만3,720달러어치 매도",
       "newsUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSV0VIbDZRMl9LNVhfTDNiXy1jTm1qS3kwek93WDl5SFJtMHNIeGNEeFhUamNkcWh5eC1IUXVmZE1wQlF6ZHNiRGxzaWthTnFuRmc5aERFelBlMW9GaXcySjVHeTBGc2JDVlpoU3ZOcnpGSUYybGpQWGlRRQ?oc=5",
       "newsDate": "10.30",
       "newsPublisher": "Investing.com 한국어",
       "tone": "neutral"
+    },
+    {
+      "t": "006400",
+      "n": "삼성SDI",
+      "m": "KR",
+      "s": "2차전지",
+      "r": 2,
+      "what": "전기차·ESS용 배터리 셀 제조사",
+      "price": 440500,
+      "currency": "KRW",
+      "changePct": -0.11,
+      "updatedAt": "2026-12-23 09:26 KST",
+      "newsTitle": "AI주식상승확률분석 : 삼성SDI (006400) 주가 전망과 상승확률 분석",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LV0xCc2lTQWhrb251eHBaUFBWNGM1Z3JtX3EzVFU5TnF6cTFkX3BHM2lSNlBmcmNQNUdmNm1iN1RoaHdVQU8tSUJwWlVyakIxcVZIME9XREhBbmVPd1p1bQ?oc=5",
+      "newsDate": "09.07",
+      "newsPublisher": "Investing.com 한국어",
+      "tone": "good"
     },
     {
       "t": "GOOGL",
@@ -4040,29 +2929,12 @@
       "price": 289.92,
       "currency": "USD",
       "changePct": -0.08,
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "newsTitle": "[미국주식 분석] 알파벳 클라우드 매출 103% 급증에도 잉여현금흐름 적자 확대… AI 버블 논쟁 지속",
       "newsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aSkJualJaRG9uU0Q3akhTOVlXS3JtbFZVdjF3eWV2NzVlU0ozTVlJQzJjRXliTXdlUkxCSHY4RHpzaDAweG5YOVdyV0FoNXVkTVlRUFAtWUxIVHdVU1pYOGhfbVp5UQ?oc=5",
       "newsDate": "12.19",
       "newsPublisher": "CEO Economy",
       "tone": "mixed"
-    },
-    {
-      "t": "105560",
-      "n": "KB금융",
-      "m": "KR",
-      "s": "금융·배당",
-      "r": 1,
-      "what": "국내 대표 금융지주·배당 관심주",
-      "price": 140100,
-      "currency": "KRW",
-      "changePct": -0.07,
-      "updatedAt": "2026-12-23 07:00 KST",
-      "newsTitle": "KB금융, 7,000억 원 자기주식 취득 신탁계약 해지…4,132,389주 소각 예정",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SY3pueW1BWE9JV1pzV3c1ejJHWGh1MFFkdzgtWUhwTGRIRHBHV0N1MkNMZ1NZZkRIb1lkeU9QRlpxMDV5ZVh2d2xhYmJ6WlA0czRhX1A4aVVCQWhxMkRyV2xxOWRmSzA?oc=5",
-      "newsDate": "12.16",
-      "newsPublisher": "파이낸스투데이",
-      "tone": "good"
     },
     {
       "t": "MSFT",
@@ -4074,7 +2946,7 @@
       "price": 458.91,
       "currency": "USD",
       "changePct": 0.03,
-      "updatedAt": "2026-12-23 07:00 KST",
+      "updatedAt": "2026-12-23 09:26 KST",
       "newsTitle": "마이크로소프트(MSFT) 주가 전망 — 목표주가 440 ~ 870달러, 왜 이렇게 갈리는가",
       "newsUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS3UxeWJtazhHZUhrRElhYkhmeVZ3a0Y4eDhob1FKdjM5bDB1dHFkaWRvX2pRWUtCVW14eUVqblBDUHhpVXNnYW91cjhvaURydFhXLTVHRkFWb0tQOXFLcVo3cmhQVnBuMkw2Wk9pa2hLMDJUTDBOVWpJSXlUMDU0MmFiNU1PcGtwZXc?oc=5",
       "newsDate": "12.17",
