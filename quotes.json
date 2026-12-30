@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-30 09:27 KST",
+  "generatedAt": "2026-12-30 10:35 KST",
   "headline": "아이온큐이(가) $32.05으로 +8.39% 올랐어. 최근 소식은 '아이온큐(IONQ) 주가 전망 2026: 평균 목표가 54달러, 스카이워터 인수와…' 참고해.",
-  "headlineNote": "관심 10개 · 시장 지수 2개 · 관찰 후보 17개를 2026-12-30 09:27 KST 기준으로 새로 갱신했어.",
+  "headlineNote": "관심 10개 · 시장 지수 2개 · 관찰 후보 17개를 2026-12-30 10:35 KST 기준으로 새로 갱신했어.",
   "markets": [
     {
       "title": "국내 증시 · 환율",
-      "asOf": "2026-12-30 09:27 KST",
+      "asOf": "2026-12-30 10:35 KST",
       "facts": [
-        "코스피: 5,148.48pt (-1.72%)",
-        "코스닥: 761.70pt (-0.01%)",
-        "원/달러: 1,335.08원 (+0.30%)"
+        "코스피: 5,159.29pt (-1.51%)",
+        "코스닥: 767.42pt (+0.74%)",
+        "원/달러: 1,335.78원 (+0.35%)"
       ],
-      "reading": "전반적으로 약세 흐름이야. 관심 종목이 시장 때문인지 개별 악재 때문인지 구분해서 봐.",
+      "reading": "전반적으로 상승 우위 흐름이야. 변동성 큰 종목은 추격 매수 전에 이유부터 확인해.",
       "sources": [
         {
           "publisher": "Yahoo Finance",
@@ -23,7 +23,7 @@
     },
     {
       "title": "미국 증시",
-      "asOf": "2026-12-30 09:27 KST",
+      "asOf": "2026-12-30 10:35 KST",
       "facts": [
         "나스닥: 24,936.33pt (-0.61%)",
         "S&P 500: 7,393.40pt (-0.34%)"
@@ -45,17 +45,17 @@
       "name": "NEW (넥스트엔터테인먼트월드)",
       "exchange": "KOSDAQ",
       "sector": "미디어·엔터",
-      "price": 1375,
+      "price": 1452,
       "prevClose": 1372,
-      "change": 3,
-      "changePct": 0.22,
+      "change": 80,
+      "changePct": 5.83,
       "open": 1371,
-      "high": 1375,
+      "high": 1479,
       "low": 1371,
-      "volume": 0,
+      "volume": 50398,
       "marketCapText": "약 401억 원",
       "range52w": "929원 ~ 2,635원",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "earningsDate": "2027-03-19",
       "earningsLabel": "2026년 4분기·연간 사업보고서 (예상)",
       "intraday": [
@@ -64,8 +64,64 @@
           1375
         ],
         [
-          "09:02",
-          1375
+          "09:05",
+          1376
+        ],
+        [
+          "09:10",
+          1431
+        ],
+        [
+          "09:15",
+          1410
+        ],
+        [
+          "09:20",
+          1423
+        ],
+        [
+          "09:25",
+          1416
+        ],
+        [
+          "09:30",
+          1419
+        ],
+        [
+          "09:35",
+          1425
+        ],
+        [
+          "09:40",
+          1466
+        ],
+        [
+          "09:45",
+          1461
+        ],
+        [
+          "09:50",
+          1464
+        ],
+        [
+          "09:55",
+          1448
+        ],
+        [
+          "10:00",
+          1450
+        ],
+        [
+          "10:05",
+          1455
+        ],
+        [
+          "10:10",
+          1453
+        ],
+        [
+          "10:14",
+          1452
         ]
       ],
       "daily": [
@@ -127,7 +183,7 @@
         ],
         [
           "12/30",
-          1375
+          1452
         ]
       ],
       "headlines": [
@@ -156,33 +212,33 @@
           "reading": "긍정적인 키워드가 포함된 소식이야. 숫자·공시도 같이 확인해."
         },
         {
-          "date": "01.25",
-          "publisher": "전자신문",
-          "title": "[ET투자뉴스][NEW 지분 변동] 디비자산운용(주)-1.31%p 감소, 4.78% 보유",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tTEZOZHYwYU05aEI1c2tuSEdMWFc2U2hUQ0pEdGRHUHU5Zy1ibUlERllLZmk1ZUc0Q3h1YklySURFLWFHRFE1eGExRHpfQQ?oc=5",
-          "tone": "bad",
-          "reading": "주의가 필요한 키워드가 있어. 원문에서 실제 영향 범위를 체크해."
-        },
-        {
           "date": "12.08",
           "publisher": "파이낸스투데이",
           "title": "NEW, 수성자산운용 보유비율 10.09%로…전환사채 행사가액 조정",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YNUNXTEpTVUEyWXJUN1dOQVVYUUxOYlg1aVZtNW8wMWphWjQ2aDUtcTRjdDl0RUd4aGh0NmR3U3NVQWxYQWZIN2cyWldfOGZBa3hIZXV0Qi0xTDNEUGdzV25fa1FSbTc3ZUU4MA?oc=5",
           "tone": "bad",
           "reading": "주의가 필요한 키워드가 있어. 원문에서 실제 영향 범위를 체크해."
+        },
+        {
+          "date": "07.20",
+          "publisher": "edaily.co.kr",
+          "title": "NEW, 배당·자사주 취득 재원 확보… 주주가치 제고",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTjVBdHVpMTg2VkhEWjJWZXZFMzcwN1J3Z1JoRDJKb2ZOV1hqM1JoRzQ2ck54Tm9PcVlfWEVlSXp6NGxNbHJtb1RlQTRFNjBPV09WSTNiSUh2Q0lJZTdWWTFnQ3c3MWpFb2t0Rk54V05xbGhpX2JHMGp5MzdvdXJYbg?oc=5",
+          "tone": "good",
+          "reading": "긍정적인 키워드가 포함된 소식이야. 숫자·공시도 같이 확인해."
         }
       ],
       "currency": "KRW"
     },
     "003670": {
-      "price": 180000,
+      "price": 183900,
       "prevClose": 179600,
-      "change": 400,
-      "changePct": 0.22,
+      "change": 4300,
+      "changePct": 2.39,
       "open": 177800,
-      "high": 181000,
+      "high": 186700,
       "low": 177800,
-      "volume": 14703,
+      "volume": 170156,
       "currency": "KRW",
       "intraday": [
         [
@@ -191,11 +247,63 @@
         ],
         [
           "09:05",
-          180400
+          181000
         ],
         [
-          "09:07",
-          180000
+          "09:10",
+          182000
+        ],
+        [
+          "09:15",
+          182200
+        ],
+        [
+          "09:20",
+          182600
+        ],
+        [
+          "09:25",
+          183200
+        ],
+        [
+          "09:30",
+          184300
+        ],
+        [
+          "09:35",
+          184700
+        ],
+        [
+          "09:40",
+          185100
+        ],
+        [
+          "09:45",
+          184300
+        ],
+        [
+          "09:50",
+          186400
+        ],
+        [
+          "09:55",
+          184400
+        ],
+        [
+          "10:00",
+          182700
+        ],
+        [
+          "10:05",
+          182600
+        ],
+        [
+          "10:10",
+          183700
+        ],
+        [
+          "10:15",
+          183900
         ]
       ],
       "daily": [
@@ -257,14 +365,14 @@
         ],
         [
           "12/30",
-          180000
+          183900
         ]
       ],
       "exchange": "KOSPI",
       "ticker": "003670",
       "name": "포스코퓨처엠",
       "sector": "2차전지",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "12.22",
@@ -299,7 +407,7 @@
           "reading": "긍정적인 키워드가 포함된 소식이야. 숫자·공시도 같이 확인해."
         },
         {
-          "date": "01.01",
+          "date": "10.23",
           "publisher": "데일리바이트(DAILY BYTE)",
           "title": "포스코퓨처엠 003670 주가와 핵심 뉴스 | 리틀빗",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yYzZSMFVsVERYWHlIV2ItTE5od0FJdy1oTnB6d0NQeXM5VG1yc1ZLc3ZnaVZaSDdfUXRHYV9ZMXlMM243T1VNVTJTOEs5VnhGWGVHUzdOS242NDR1ZkxidVhuYW1HM0xBM2NDdHd3?oc=5",
@@ -562,6 +670,10 @@
       ],
       "daily": [
         [
+          "12/07",
+          31.21
+        ],
+        [
           "12/08",
           31.05
         ],
@@ -616,17 +728,13 @@
         [
           "12/28",
           29.57
-        ],
-        [
-          "12/29",
-          32.05
         ]
       ],
       "exchange": "US",
       "ticker": "IONQ",
       "name": "아이온큐",
       "sector": "양자컴퓨팅",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "12.29",
@@ -671,14 +779,14 @@
       ]
     },
     "247540": {
-      "price": 106300,
+      "price": 111900,
       "prevClose": 104400,
-      "change": 1900,
-      "changePct": 1.82,
+      "change": 7500,
+      "changePct": 7.18,
       "open": 103600,
-      "high": 106700,
+      "high": 113400,
       "low": 103600,
-      "volume": 25629,
+      "volume": 346806,
       "currency": "KRW",
       "intraday": [
         [
@@ -687,11 +795,63 @@
         ],
         [
           "09:05",
-          106300
+          107500
         ],
         [
-          "09:07",
-          106300
+          "09:10",
+          108800
+        ],
+        [
+          "09:15",
+          109400
+        ],
+        [
+          "09:20",
+          109700
+        ],
+        [
+          "09:25",
+          110800
+        ],
+        [
+          "09:30",
+          111700
+        ],
+        [
+          "09:35",
+          111400
+        ],
+        [
+          "09:40",
+          112100
+        ],
+        [
+          "09:45",
+          111400
+        ],
+        [
+          "09:50",
+          113400
+        ],
+        [
+          "09:55",
+          111000
+        ],
+        [
+          "10:00",
+          110100
+        ],
+        [
+          "10:05",
+          110400
+        ],
+        [
+          "10:10",
+          111100
+        ],
+        [
+          "10:15",
+          111900
         ]
       ],
       "daily": [
@@ -753,14 +913,14 @@
         ],
         [
           "12/30",
-          106300
+          111900
         ]
       ],
       "exchange": "KOSDAQ",
       "ticker": "247540",
       "name": "에코프로비엠",
       "sector": "2차전지",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "11.10",
@@ -805,14 +965,14 @@
       ]
     },
     "005490": {
-      "price": 285500,
+      "price": 292500,
       "prevClose": 282500,
-      "change": 3000,
-      "changePct": 1.06,
+      "change": 10000,
+      "changePct": 3.54,
       "open": 281000,
-      "high": 286500,
+      "high": 293500,
       "low": 280500,
-      "volume": 5707,
+      "volume": 77284,
       "currency": "KRW",
       "intraday": [
         [
@@ -821,11 +981,63 @@
         ],
         [
           "09:05",
-          285500
+          286000
         ],
         [
-          "09:07",
-          285500
+          "09:10",
+          286500
+        ],
+        [
+          "09:15",
+          286500
+        ],
+        [
+          "09:20",
+          288000
+        ],
+        [
+          "09:25",
+          289000
+        ],
+        [
+          "09:30",
+          290500
+        ],
+        [
+          "09:35",
+          291500
+        ],
+        [
+          "09:40",
+          292500
+        ],
+        [
+          "09:45",
+          292500
+        ],
+        [
+          "09:50",
+          293500
+        ],
+        [
+          "09:55",
+          291000
+        ],
+        [
+          "10:00",
+          290000
+        ],
+        [
+          "10:05",
+          290500
+        ],
+        [
+          "10:10",
+          293000
+        ],
+        [
+          "10:15",
+          292500
         ]
       ],
       "daily": [
@@ -887,14 +1099,14 @@
         ],
         [
           "12/30",
-          285500
+          292500
         ]
       ],
       "exchange": "KOSPI",
       "ticker": "005490",
       "name": "POSCO홀딩스",
       "sector": "철강·소재",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "12.04",
@@ -939,14 +1151,14 @@
       ]
     },
     "462010": {
-      "price": 4530,
+      "price": 4695,
       "prevClose": 4465,
-      "change": 65,
-      "changePct": 1.46,
+      "change": 230,
+      "changePct": 5.15,
       "open": 4460,
-      "high": 4545,
+      "high": 4750,
       "low": 4460,
-      "volume": 415084,
+      "volume": 3619782,
       "currency": "KRW",
       "intraday": [
         [
@@ -955,11 +1167,63 @@
         ],
         [
           "09:05",
-          4535
+          4575
         ],
         [
-          "09:07",
-          4530
+          "09:10",
+          4595
+        ],
+        [
+          "09:15",
+          4625
+        ],
+        [
+          "09:20",
+          4640
+        ],
+        [
+          "09:25",
+          4650
+        ],
+        [
+          "09:30",
+          4685
+        ],
+        [
+          "09:35",
+          4685
+        ],
+        [
+          "09:40",
+          4700
+        ],
+        [
+          "09:45",
+          4690
+        ],
+        [
+          "09:50",
+          4750
+        ],
+        [
+          "09:55",
+          4685
+        ],
+        [
+          "10:00",
+          4645
+        ],
+        [
+          "10:05",
+          4655
+        ],
+        [
+          "10:10",
+          4690
+        ],
+        [
+          "10:15",
+          4695
         ]
       ],
       "daily": [
@@ -1021,14 +1285,14 @@
         ],
         [
           "12/30",
-          4530
+          4695
         ]
       ],
       "exchange": "KOSPI",
       "ticker": "462010",
       "name": "TIGER 2차전지소재Fn",
       "sector": "ETF·2차전지",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "03.31",
@@ -1326,6 +1590,10 @@
       ],
       "daily": [
         [
+          "12/07",
+          45.57
+        ],
+        [
           "12/08",
           46.42
         ],
@@ -1380,17 +1648,13 @@
         [
           "12/28",
           46.28
-        ],
-        [
-          "12/29",
-          45.03
         ]
       ],
       "exchange": "US",
       "ticker": "CRCL",
       "name": "서클 인터넷 그룹",
       "sector": "핀테크",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "12.15",
@@ -1688,6 +1952,10 @@
       ],
       "daily": [
         [
+          "12/07",
+          128.2
+        ],
+        [
           "12/08",
           135.13
         ],
@@ -1742,17 +2010,13 @@
         [
           "12/28",
           154.47
-        ],
-        [
-          "12/29",
-          154.5
         ]
       ],
       "exchange": "US",
       "ticker": "SPCX",
       "name": "스페이스X",
       "sector": "우주항공",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "12.27",
@@ -2050,6 +2314,10 @@
       ],
       "daily": [
         [
+          "12/07",
+          22.3
+        ],
+        [
           "12/08",
           22.24
         ],
@@ -2104,17 +2372,13 @@
         [
           "12/28",
           24.27
-        ],
-        [
-          "12/29",
-          23.97
         ]
       ],
       "exchange": "US",
       "ticker": "AIPO",
       "name": "AIPO (AI·전력 인프라 ETF)",
       "sector": "ETF·AI 인프라",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "07.17",
@@ -2412,6 +2676,10 @@
       ],
       "daily": [
         [
+          "12/07",
+          54.49
+        ],
+        [
           "12/08",
           57.14
         ],
@@ -2466,17 +2734,13 @@
         [
           "12/28",
           54.21
-        ],
-        [
-          "12/29",
-          53.67
         ]
       ],
       "exchange": "US",
       "ticker": "RKLB",
       "name": "로켓 랩",
       "sector": "우주항공",
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "headlines": [
         {
           "date": "12.21",
@@ -2563,12 +2827,12 @@
       "fact": "Celltrion 주가 오늘 | 068270/KRW 실시간 차트 및 뉴스"
     },
     "105560": {
-      "date": "12.29",
+      "date": "12.30",
       "publisher": "재경일보",
-      "title": "[특징주] KB금융, 14만 4,000원에 거래 중…기업 설명회 개최 예정",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5MndMVUlOdGU0ZTVIU1RlSHhnNTB5UkZBaVFUUTFBang5cXJlTlZPQm1ORzRpQ0xWdG5PeEtnbHBHSVM5ZUVnR01HZw?oc=5",
-      "tone": "neutral",
-      "fact": "[특징주] KB금융, 14만 4,000원에 거래 중…기업 설명회 개최 예정"
+      "title": "[특징주] KB금융, 14만 3700원 기록하며 0.76% 하락세",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xc3V4cERRXzFzeFVVNm1UNEhoNTNZc3N3YmdkZ0F5X3Z6QldWU2hjZHdBNEtoQU1IempkU0NvNHc2TDBTYVlvbUVvNA?oc=5",
+      "tone": "bad",
+      "fact": "[특징주] KB금융, 14만 3700원 기록하며 0.76% 하락세"
     },
     "AAPL": {
       "date": "11.06",
@@ -2627,12 +2891,12 @@
       "fact": "AI주식상승확률분석 : SK하이닉스 (000660) 주가 전망과 상승확률 분석"
     },
     "035420": {
-      "date": "12.29",
+      "date": "12.30",
       "publisher": "재경일보",
-      "title": "NAVER, 2.01% 상승하며 15만 7700원에 거래 마쳐",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qdkpFZ2ZDLVhnOTJKRm9FOWU0TE9PX2xWclhKX3pxejI2X25Zb1FSaG15U25wU3oxMDV3eHdmTThnSVprYnRKZHpxWQ?oc=5",
+      "title": "NAVER, 주가 0.57% 상승하며 15만 8,600원에 거래 중",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wRW1VNEZ4WTQza0RlcHJ0TUFBNHFJUC1famhrZW16ZjUzWXNqaDRQNXFHYUJ5dDA5cXIxQVlNRDlvNTU0ZXFkUk9tRQ?oc=5",
       "tone": "good",
-      "fact": "NAVER, 2.01% 상승하며 15만 7700원에 거래 마쳐"
+      "fact": "NAVER, 주가 0.57% 상승하며 15만 8,600원에 거래 중"
     },
     "035900": {
       "date": "12.02",
@@ -2661,16 +2925,67 @@
   },
   "discover": [
     {
+      "t": "035900",
+      "n": "JYP Ent.",
+      "m": "KR",
+      "s": "미디어·엔터",
+      "r": 2,
+      "what": "글로벌 K-팝 아티스트 기획·제작사",
+      "price": 53200,
+      "currency": "KRW",
+      "changePct": 9.47,
+      "updatedAt": "2026-12-30 10:35 KST",
+      "newsTitle": "주가 부진 깊은 JYP Ent., 美 투자사는 왜 추가 베팅했나 [엔터코노미]",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xaGd6VVhhQ1JhN3c4M3FLazcwVE9OUUNlUF93TmpoWmQwdE5VcjZuQmQ1MWdtM0pId09rUnBkTzRSMnRNSWNwR1EwN1VGejFDSHczRVdVVWdGcXpCallR?oc=5",
+      "newsDate": "12.02",
+      "newsPublisher": "MTN 머니투데이방송",
+      "tone": "bad"
+    },
+    {
+      "t": "041510",
+      "n": "에스엠",
+      "m": "KR",
+      "s": "미디어·엔터",
+      "r": 2,
+      "what": "K-팝 음반·공연·IP 사업 중심 엔터사",
+      "price": 95500,
+      "currency": "KRW",
+      "changePct": 4.83,
+      "updatedAt": "2026-12-30 10:35 KST",
+      "newsTitle": "[MK 골든크로스 돌파종목 : 국일신동(060480) & 에스엠(041510)]",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4weklTQnpMZ0pLNDhBU2dpUExQbzBxMkdQanVKLTNDX2xmQV91cU8yZ2g3aEVPcnUwUk9HSkIyQ2NfVDJoZUpKaHVTODZyUEVFTFE?oc=5",
+      "newsDate": "11.19",
+      "newsPublisher": "매일경제 마켓",
+      "tone": "good"
+    },
+    {
+      "t": "035760",
+      "n": "CJ ENM",
+      "m": "KR",
+      "s": "미디어·엔터",
+      "r": 2,
+      "what": "방송·영화·음악·커머스 종합 콘텐츠 기업",
+      "price": 43400,
+      "currency": "KRW",
+      "changePct": 4.58,
+      "updatedAt": "2026-12-30 10:35 KST",
+      "newsTitle": "InvestingPro 적정가치 분석 이후 CJ ENM 주가 65% 급등 By Investing.com",
+      "newsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWHktRmtBZ1VOWTBja2RpMGNBSHpGbFEzTFY4b2c4VzhaajduZ2dva3VjbFhRdWZtVzJEa05GN0NxTmdLNTRJc3kyTXl0REJGSFVpcE12RkdQTElZOHNhWUIyNUliN1hnZFhJcnRIdVNXT3pDTnc?oc=5",
+      "newsDate": "11.21",
+      "newsPublisher": "Investing.com 한국어",
+      "tone": "good"
+    },
+    {
       "t": "000660",
       "n": "SK하이닉스",
       "m": "KR",
       "s": "반도체·AI",
       "r": 2,
       "what": "HBM 등 AI용 메모리 반도체 주력 기업",
-      "price": 1112000,
+      "price": 1114000,
       "currency": "KRW",
-      "changePct": -3.89,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "changePct": -3.72,
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "AI주식상승확률분석 : SK하이닉스 (000660) 주가 전망과 상승확률 분석",
       "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTd0tlQVhYZG93OWFQRnFVa3NFbEtyV1lZdUc5RnZESUJBMHg3OEFwblM5OTRseG5CdGU1WFFabjBUZXJPclJIRGpIaUtjczZSLUxwX0hFTU9rekRWZlVCMQ?oc=5",
       "newsDate": "12.08",
@@ -2678,21 +2993,21 @@
       "tone": "good"
     },
     {
-      "t": "035900",
-      "n": "JYP Ent.",
+      "t": "012450",
+      "n": "한화에어로스페이스",
       "m": "KR",
-      "s": "미디어·엔터",
+      "s": "우주항공",
       "r": 2,
-      "what": "글로벌 K-팝 아티스트 기획·제작사",
-      "price": 50000,
+      "what": "항공엔진·방산·우주발사체 핵심 기업",
+      "price": 752000,
       "currency": "KRW",
-      "changePct": 2.88,
-      "updatedAt": "2026-12-30 09:27 KST",
-      "newsTitle": "주가 부진 깊은 JYP Ent., 美 투자사는 왜 추가 베팅했나 [엔터코노미]",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xaGd6VVhhQ1JhN3c4M3FLazcwVE9OUUNlUF93TmpoWmQwdE5VcjZuQmQ1MWdtM0pId09rUnBkTzRSMnRNSWNwR1EwN1VGejFDSHczRVdVVWdGcXpCallR?oc=5",
-      "newsDate": "12.02",
-      "newsPublisher": "MTN 머니투데이방송",
-      "tone": "bad"
+      "changePct": -3.22,
+      "updatedAt": "2026-12-30 10:35 KST",
+      "newsTitle": "[뉴스락 주식네비] 한화에어로스페이스, 3Q 영업익 1.1조 전망…수출시장 '확장'",
+      "newsUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mTHFTLU5tLVVaRHFHSzZRMEt0SmtFRkJVMHlpaXBfcHVHNGkwdFN5Zi1ZLTNuakEwTmdjRkw5alZmbTFmd0VLTkRSOVh3OXRQZjVZU2NPSHp0VDF0Y1NtaWI2T2t4TC0xQVNtWQ?oc=5",
+      "newsDate": "10.16",
+      "newsPublisher": "뉴스락",
+      "tone": "good"
     },
     {
       "t": "005930",
@@ -2701,10 +3016,10 @@
       "s": "반도체·AI",
       "r": 1,
       "what": "메모리 반도체·스마트폰·가전 글로벌 대표 기업",
-      "price": 176000,
+      "price": 175900,
       "currency": "KRW",
-      "changePct": -2.82,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "changePct": -2.87,
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "[생생한 주식쇼 생쇼] 삼성전자(005930) 실적 발표 이후, 하반기 순환매 장세 대비 전략",
       "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KZ09aUUFyN0dwUXJiUngzaFdfZlVoNkJ6Yzl5S2JjeWl2Z25IejhXZWo5T2ZlS0REU3lNcEk2UWFsb2MyaXNfQWZEc3lITmtqaVE?oc=5",
       "newsDate": "07.07",
@@ -2721,46 +3036,12 @@
       "price": 63.03,
       "currency": "USD",
       "changePct": -2.43,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "실적 호조에도 주가 떨어진 넷플릭스…무엇이 발목 잡았나",
       "newsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbk90M2tDVUxVVHB2NFBLODQ3MlhYSkxINVdjN2xfOXNLa0psc3R6R3hPS3Qyay1WTGU1WktJTDlqakFtWW9KcnFONlZaUjcxRHpFM1dyNHB4NWNZeEJfSE16b09BMU1yWGpFME5wTHA?oc=5",
       "newsDate": "10.21",
       "newsPublisher": "연합인포맥스",
       "tone": "neutral"
-    },
-    {
-      "t": "035760",
-      "n": "CJ ENM",
-      "m": "KR",
-      "s": "미디어·엔터",
-      "r": 2,
-      "what": "방송·영화·음악·커머스 종합 콘텐츠 기업",
-      "price": 42350,
-      "currency": "KRW",
-      "changePct": 2.05,
-      "updatedAt": "2026-12-30 09:27 KST",
-      "newsTitle": "InvestingPro 적정가치 분석 이후 CJ ENM 주가 65% 급등 By Investing.com",
-      "newsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWHktRmtBZ1VOWTBja2RpMGNBSHpGbFEzTFY4b2c4VzhaajduZ2dva3VjbFhRdWZtVzJEa05GN0NxTmdLNTRJc3kyTXl0REJGSFVpcE12RkdQTElZOHNhWUIyNUliN1hnZFhJcnRIdVNXT3pDTnc?oc=5",
-      "newsDate": "11.21",
-      "newsPublisher": "Investing.com 한국어",
-      "tone": "good"
-    },
-    {
-      "t": "041510",
-      "n": "에스엠",
-      "m": "KR",
-      "s": "미디어·엔터",
-      "r": 2,
-      "what": "K-팝 음반·공연·IP 사업 중심 엔터사",
-      "price": 92900,
-      "currency": "KRW",
-      "changePct": 1.98,
-      "updatedAt": "2026-12-30 09:27 KST",
-      "newsTitle": "[MK 골든크로스 돌파종목 : 국일신동(060480) & 에스엠(041510)]",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4weklTQnpMZ0pLNDhBU2dpUExQbzBxMkdQanVKLTNDX2xmQV91cU8yZ2g3aEVPcnUwUk9HSkIyQ2NfVDJoZUpKaHVTODZyUEVFTFE?oc=5",
-      "newsDate": "11.19",
-      "newsPublisher": "매일경제 마켓",
-      "tone": "good"
     },
     {
       "t": "GOOGL",
@@ -2772,7 +3053,7 @@
       "price": 285.55,
       "currency": "USD",
       "changePct": -1.59,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "[미국주식 분석] 알파벳 클라우드 매출 103% 급증, capex도 눈덩이…AI 버블 논쟁서 '실적파' 자리매김",
       "newsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yUXYyTndJRmh1SEw0c1NYLXZYY0RCY21sUlZKc3hPZGpxTjlhTzZFS25IbkpfRWtaWndwaHVFQWdvM1VGMHFPX0VkVG9nZTNpUm9iZmVDUjlrZ3I1LXZrelEwaXBZZw?oc=5",
       "newsDate": "12.27",
@@ -2780,38 +3061,38 @@
       "tone": "neutral"
     },
     {
-      "t": "012450",
-      "n": "한화에어로스페이스",
+      "t": "035420",
+      "n": "NAVER",
       "m": "KR",
-      "s": "우주항공",
+      "s": "플랫폼·인터넷",
       "r": 2,
-      "what": "항공엔진·방산·우주발사체 핵심 기업",
-      "price": 767000,
+      "what": "검색·쇼핑·웹툰·AI 국내 대표 플랫폼",
+      "price": 160000,
       "currency": "KRW",
-      "changePct": -1.29,
-      "updatedAt": "2026-12-30 09:27 KST",
-      "newsTitle": "[뉴스락 주식네비] 한화에어로스페이스, 3Q 영업익 1.1조 전망…수출시장 '확장'",
-      "newsUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mTHFTLU5tLVVaRHFHSzZRMEt0SmtFRkJVMHlpaXBfcHVHNGkwdFN5Zi1ZLTNuakEwTmdjRkw5alZmbTFmd0VLTkRSOVh3OXRQZjVZU2NPSHp0VDF0Y1NtaWI2T2t4TC0xQVNtWQ?oc=5",
-      "newsDate": "10.16",
-      "newsPublisher": "뉴스락",
+      "changePct": 1.46,
+      "updatedAt": "2026-12-30 10:35 KST",
+      "newsTitle": "NAVER, 주가 0.57% 상승하며 15만 8,600원에 거래 중",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wRW1VNEZ4WTQza0RlcHJ0TUFBNHFJUC1famhrZW16ZjUzWXNqaDRQNXFHYUJ5dDA5cXIxQVlNRDlvNTU0ZXFkUk9tRQ?oc=5",
+      "newsDate": "12.30",
+      "newsPublisher": "재경일보",
       "tone": "good"
     },
     {
-      "t": "006400",
-      "n": "삼성SDI",
+      "t": "068270",
+      "n": "셀트리온",
       "m": "KR",
-      "s": "2차전지",
+      "s": "바이오",
       "r": 2,
-      "what": "전기차·ESS용 배터리 셀 제조사",
-      "price": 464500,
+      "what": "바이오시밀러·신약 개발 제약사",
+      "price": 227500,
       "currency": "KRW",
-      "changePct": -1.28,
-      "updatedAt": "2026-12-30 09:27 KST",
-      "newsTitle": "AI주식상승확률분석 : 삼성SDI (006400) 주가 전망과 상승확률 분석",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LV0xCc2lTQWhrb251eHBaUFBWNGM1Z3JtX3EzVFU5TnF6cTFkX3BHM2lSNlBmcmNQNUdmNm1iN1RoaHdVQU8tSUJwWlVyakIxcVZIME9XREhBbmVPd1p1bQ?oc=5",
-      "newsDate": "09.07",
-      "newsPublisher": "Investing.com 한국어",
-      "tone": "good"
+      "changePct": 1.34,
+      "updatedAt": "2026-12-30 10:35 KST",
+      "newsTitle": "Celltrion 주가 오늘 | 068270/KRW 실시간 차트 및 뉴스",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WOG10cVk3U3Jqa1RjSXdmWENaN0VzVnEzeFhQSHU1V3BNTVlnSWE0THVvMGt5V2JNZkJFVEROb2s1MkxUTUlFSkZ1WlBxUThWSWlpOFQ1bTlDaHRXYWc2b2ItWjIycnc?oc=5",
+      "newsDate": "12.25",
+      "newsPublisher": "Traders Union",
+      "tone": "neutral"
     },
     {
       "t": "NVDA",
@@ -2823,12 +3104,29 @@
       "price": 140.11,
       "currency": "USD",
       "changePct": -1.23,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
       "newsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
       "newsDate": "12.30",
       "newsPublisher": "BeInCrypto",
       "tone": "neutral"
+    },
+    {
+      "t": "006400",
+      "n": "삼성SDI",
+      "m": "KR",
+      "s": "2차전지",
+      "r": 2,
+      "what": "전기차·ESS용 배터리 셀 제조사",
+      "price": 465500,
+      "currency": "KRW",
+      "changePct": -1.06,
+      "updatedAt": "2026-12-30 10:35 KST",
+      "newsTitle": "AI주식상승확률분석 : 삼성SDI (006400) 주가 전망과 상승확률 분석",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LV0xCc2lTQWhrb251eHBaUFBWNGM1Z3JtX3EzVFU5TnF6cTFkX3BHM2lSNlBmcmNQNUdmNm1iN1RoaHdVQU8tSUJwWlVyakIxcVZIME9XREhBbmVPd1p1bQ?oc=5",
+      "newsDate": "09.07",
+      "newsPublisher": "Investing.com 한국어",
+      "tone": "good"
     },
     {
       "t": "105560",
@@ -2837,32 +3135,15 @@
       "s": "금융·배당",
       "r": 1,
       "what": "국내 대표 금융지주·배당 관심주",
-      "price": 143700,
+      "price": 144100,
       "currency": "KRW",
-      "changePct": -0.76,
-      "updatedAt": "2026-12-30 09:27 KST",
-      "newsTitle": "[특징주] KB금융, 14만 4,000원에 거래 중…기업 설명회 개최 예정",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5MndMVUlOdGU0ZTVIU1RlSHhnNTB5UkZBaVFUUTFBang5cXJlTlZPQm1ORzRpQ0xWdG5PeEtnbHBHSVM5ZUVnR01HZw?oc=5",
-      "newsDate": "12.29",
+      "changePct": -0.48,
+      "updatedAt": "2026-12-30 10:35 KST",
+      "newsTitle": "[특징주] KB금융, 14만 3700원 기록하며 0.76% 하락세",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xc3V4cERRXzFzeFVVNm1UNEhoNTNZc3N3YmdkZ0F5X3Z6QldWU2hjZHdBNEtoQU1IempkU0NvNHc2TDBTYVlvbUVvNA?oc=5",
+      "newsDate": "12.30",
       "newsPublisher": "재경일보",
-      "tone": "neutral"
-    },
-    {
-      "t": "035420",
-      "n": "NAVER",
-      "m": "KR",
-      "s": "플랫폼·인터넷",
-      "r": 2,
-      "what": "검색·쇼핑·웹툰·AI 국내 대표 플랫폼",
-      "price": 158500,
-      "currency": "KRW",
-      "changePct": 0.51,
-      "updatedAt": "2026-12-30 09:27 KST",
-      "newsTitle": "NAVER, 2.01% 상승하며 15만 7700원에 거래 마쳐",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qdkpFZ2ZDLVhnOTJKRm9FOWU0TE9PX2xWclhKX3pxejI2X25Zb1FSaG15U25wU3oxMDV3eHdmTThnSVprYnRKZHpxWQ?oc=5",
-      "newsDate": "12.29",
-      "newsPublisher": "재경일보",
-      "tone": "good"
+      "tone": "bad"
     },
     {
       "t": "MSFT",
@@ -2874,28 +3155,11 @@
       "price": 461.84,
       "currency": "USD",
       "changePct": -0.41,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "[미국주식 분석] 마이크로소프트 애저 매출 48% 급증, 설비투자도 500억 달러 육박… AI 버블 경계론 다시 고개",
       "newsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1td1JONEllT1g3S0dtRk9HYTB6T2diSHNkVXN2cXkya0RzMlFZQnMtMy1vaWRFamZ1Q2ZlejByRG9oNWtmVXNuRjNTYUdPQzdIQk1ISm15ODJJYkRFM0U0dWxHX1BpUQ?oc=5",
       "newsDate": "12.25",
       "newsPublisher": "CEO Economy",
-      "tone": "neutral"
-    },
-    {
-      "t": "068270",
-      "n": "셀트리온",
-      "m": "KR",
-      "s": "바이오",
-      "r": 2,
-      "what": "바이오시밀러·신약 개발 제약사",
-      "price": 225000,
-      "currency": "KRW",
-      "changePct": 0.22,
-      "updatedAt": "2026-12-30 09:27 KST",
-      "newsTitle": "Celltrion 주가 오늘 | 068270/KRW 실시간 차트 및 뉴스",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WOG10cVk3U3Jqa1RjSXdmWENaN0VzVnEzeFhQSHU1V3BNTVlnSWE0THVvMGt5V2JNZkJFVEROb2s1MkxUTUlFSkZ1WlBxUThWSWlpOFQ1bTlDaHRXYWc2b2ItWjIycnc?oc=5",
-      "newsDate": "12.25",
-      "newsPublisher": "Traders Union",
       "tone": "neutral"
     },
     {
@@ -2905,10 +3169,10 @@
       "s": "자동차",
       "r": 1,
       "what": "글로벌 완성차·전기차·하이브리드 제조사",
-      "price": 318500,
+      "price": 316750,
       "currency": "KRW",
-      "changePct": 0.16,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "changePct": -0.39,
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "현대차, ‘실적 쇼크’ 우려에 장중 7% 급락 [이런국장 저런주식]",
       "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tMXpiRnZVUnF4N2ZlNm5yOUVMdV81LWNPMm80djdqWjJvSUhJUmpDb05URmxIUlJadUdoQnJpYTZDVXZFWnl1UFFpc0VsYWZ2SkHSAVNBVV95cUxOcURHdkVaV0xQN3BHMnVLeUNEYVZELWlLTVNwTXVxTXlIS2pvMWtwbTdURE5XZXpsWGpKNDljdGxyTEVIYWhZOXkzN0FJUFNfWElRWQ?oc=5",
       "newsDate": "12.28",
@@ -2925,7 +3189,7 @@
       "price": 135.5,
       "currency": "USD",
       "changePct": 0.15,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "월트디즈니(DIS), 비용 절감으로 성장 재원 확보…생태계 확장 본격화-하나",
       "newsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pOUdSX2FoblN2Z0FqTDIxN3ZUTXRJUXpLQ3hOSXBQaGtzX3BHRDNxZXo3b0hTV1ByMll4OHRnSC1kN0Y5ZFpuQmJGeEJ5bkVaT3JCQzkxeDRqREF2OFlxNGJKNTdDNlZyeWJDSDR4UDZUSzVEV0E?oc=5",
       "newsDate": "11.19",
@@ -2942,7 +3206,7 @@
       "price": 343.4,
       "currency": "USD",
       "changePct": -0.1,
-      "updatedAt": "2026-12-30 09:27 KST",
+      "updatedAt": "2026-12-30 10:35 KST",
       "newsTitle": "애플(AAPL)도 주식 토큰화 거부...발행사들, 보이콧에 멈추나?",
       "newsUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13THJpZ0NtYjFFWFd3Nko1Qi1xbGVkS3F0ZzZ0ZktmSDl1UndUd1VYTDZqSlNOTU5vdjJyNmZBTVVVc0NjbFdvblN3?oc=5",
       "newsDate": "11.06",
